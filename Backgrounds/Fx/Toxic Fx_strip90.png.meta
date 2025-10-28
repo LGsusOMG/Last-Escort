@@ -1,0 +1,5489 @@
+fileFormatVersion: 2
+guid: 60c6d57b9d4753342ade8e9fe784de05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8708894775836844531
+    second: Toxic Fx_strip90_0
+  - first:
+      213: -73898101938570123
+    second: Toxic Fx_strip90_1
+  - first:
+      213: 5838339174059046331
+    second: Toxic Fx_strip90_2
+  - first:
+      213: -2288130830680728276
+    second: Toxic Fx_strip90_3
+  - first:
+      213: -1539038906306144950
+    second: Toxic Fx_strip90_4
+  - first:
+      213: 7976086239696194472
+    second: Toxic Fx_strip90_5
+  - first:
+      213: -313560939924289819
+    second: Toxic Fx_strip90_6
+  - first:
+      213: 2358000368425555272
+    second: Toxic Fx_strip90_7
+  - first:
+      213: 824067375190151642
+    second: Toxic Fx_strip90_8
+  - first:
+      213: -8986756484234060900
+    second: Toxic Fx_strip90_9
+  - first:
+      213: 244338971059365706
+    second: Toxic Fx_strip90_10
+  - first:
+      213: 902635454364713422
+    second: Toxic Fx_strip90_11
+  - first:
+      213: -4672140263529491773
+    second: Toxic Fx_strip90_12
+  - first:
+      213: 7602587007093343143
+    second: Toxic Fx_strip90_13
+  - first:
+      213: 5891999283267805260
+    second: Toxic Fx_strip90_14
+  - first:
+      213: 6639627363623076612
+    second: Toxic Fx_strip90_15
+  - first:
+      213: -6967961012093757619
+    second: Toxic Fx_strip90_16
+  - first:
+      213: -7358819564930349376
+    second: Toxic Fx_strip90_17
+  - first:
+      213: -8389527835148594027
+    second: Toxic Fx_strip90_18
+  - first:
+      213: 4274306029034332167
+    second: Toxic Fx_strip90_19
+  - first:
+      213: 2263870400237376676
+    second: Toxic Fx_strip90_20
+  - first:
+      213: -7076909559032422375
+    second: Toxic Fx_strip90_21
+  - first:
+      213: -2502337424500965738
+    second: Toxic Fx_strip90_22
+  - first:
+      213: -4874996646708685470
+    second: Toxic Fx_strip90_23
+  - first:
+      213: -2891284756617904568
+    second: Toxic Fx_strip90_24
+  - first:
+      213: 6692275946339797195
+    second: Toxic Fx_strip90_25
+  - first:
+      213: -2502738659344401143
+    second: Toxic Fx_strip90_26
+  - first:
+      213: 8851559693293929273
+    second: Toxic Fx_strip90_27
+  - first:
+      213: 2346072489043354952
+    second: Toxic Fx_strip90_28
+  - first:
+      213: 3002326483914106018
+    second: Toxic Fx_strip90_29
+  - first:
+      213: -2064458219409350251
+    second: Toxic Fx_strip90_30
+  - first:
+      213: -6174643896158419464
+    second: Toxic Fx_strip90_31
+  - first:
+      213: 3591430363654894341
+    second: Toxic Fx_strip90_32
+  - first:
+      213: -264763191963598558
+    second: Toxic Fx_strip90_33
+  - first:
+      213: -4756692484113817740
+    second: Toxic Fx_strip90_34
+  - first:
+      213: 363978625064821461
+    second: Toxic Fx_strip90_35
+  - first:
+      213: -961159053654326950
+    second: Toxic Fx_strip90_36
+  - first:
+      213: 5978976919941605764
+    second: Toxic Fx_strip90_37
+  - first:
+      213: 5467597945508911333
+    second: Toxic Fx_strip90_38
+  - first:
+      213: -7699129280856864568
+    second: Toxic Fx_strip90_39
+  - first:
+      213: -3346293727600300626
+    second: Toxic Fx_strip90_40
+  - first:
+      213: 3220756022448899900
+    second: Toxic Fx_strip90_41
+  - first:
+      213: -7232535186507870237
+    second: Toxic Fx_strip90_42
+  - first:
+      213: -5006957554165722817
+    second: Toxic Fx_strip90_43
+  - first:
+      213: 3730101263088595644
+    second: Toxic Fx_strip90_44
+  - first:
+      213: 8619854850732892179
+    second: Toxic Fx_strip90_45
+  - first:
+      213: -5417191998336919140
+    second: Toxic Fx_strip90_46
+  - first:
+      213: -6317348342075367664
+    second: Toxic Fx_strip90_47
+  - first:
+      213: -5369872255254035425
+    second: Toxic Fx_strip90_48
+  - first:
+      213: -377295879648400853
+    second: Toxic Fx_strip90_49
+  - first:
+      213: -4821132714234430317
+    second: Toxic Fx_strip90_50
+  - first:
+      213: -4464251725677382076
+    second: Toxic Fx_strip90_51
+  - first:
+      213: 8927332654356831886
+    second: Toxic Fx_strip90_52
+  - first:
+      213: -4306580842976216479
+    second: Toxic Fx_strip90_53
+  - first:
+      213: 4157271851575350993
+    second: Toxic Fx_strip90_54
+  - first:
+      213: -5033640412467198831
+    second: Toxic Fx_strip90_55
+  - first:
+      213: 3578772703844141670
+    second: Toxic Fx_strip90_56
+  - first:
+      213: 5093581425893622606
+    second: Toxic Fx_strip90_57
+  - first:
+      213: -2044655515483828780
+    second: Toxic Fx_strip90_58
+  - first:
+      213: -6013351168634341209
+    second: Toxic Fx_strip90_59
+  - first:
+      213: 2425741180287175403
+    second: Toxic Fx_strip90_60
+  - first:
+      213: 355576670610564643
+    second: Toxic Fx_strip90_61
+  - first:
+      213: -868325167200902273
+    second: Toxic Fx_strip90_62
+  - first:
+      213: 457328791027554270
+    second: Toxic Fx_strip90_63
+  - first:
+      213: -6496152033876755798
+    second: Toxic Fx_strip90_64
+  - first:
+      213: 1858814477121167184
+    second: Toxic Fx_strip90_65
+  - first:
+      213: 7790048526706867740
+    second: Toxic Fx_strip90_66
+  - first:
+      213: -5985479262627567973
+    second: Toxic Fx_strip90_67
+  - first:
+      213: 6436769055131698314
+    second: Toxic Fx_strip90_68
+  - first:
+      213: 4055155594870093793
+    second: Toxic Fx_strip90_69
+  - first:
+      213: -4593446953442385191
+    second: Toxic Fx_strip90_70
+  - first:
+      213: 73290918547350215
+    second: Toxic Fx_strip90_71
+  - first:
+      213: 8853431397856599649
+    second: Toxic Fx_strip90_72
+  - first:
+      213: -6790857304852906009
+    second: Toxic Fx_strip90_73
+  - first:
+      213: 5236349411500973295
+    second: Toxic Fx_strip90_74
+  - first:
+      213: -6395445895977824202
+    second: Toxic Fx_strip90_75
+  - first:
+      213: -4710764104736945702
+    second: Toxic Fx_strip90_76
+  - first:
+      213: -2555830366405824217
+    second: Toxic Fx_strip90_77
+  - first:
+      213: -5944144056396749285
+    second: Toxic Fx_strip90_78
+  - first:
+      213: 3872115223769995318
+    second: Toxic Fx_strip90_79
+  - first:
+      213: 5371061111773943652
+    second: Toxic Fx_strip90_80
+  - first:
+      213: 1700839250203828786
+    second: Toxic Fx_strip90_81
+  - first:
+      213: -7960330962584225037
+    second: Toxic Fx_strip90_82
+  - first:
+      213: 1431902335873991854
+    second: Toxic Fx_strip90_83
+  - first:
+      213: -69179692386576187
+    second: Toxic Fx_strip90_84
+  - first:
+      213: 8155131690760063217
+    second: Toxic Fx_strip90_85
+  - first:
+      213: -4128330171431037005
+    second: Toxic Fx_strip90_86
+  - first:
+      213: 2224473419376456828
+    second: Toxic Fx_strip90_87
+  - first:
+      213: -2566991816067992282
+    second: Toxic Fx_strip90_88
+  - first:
+      213: -8987765494582783764
+    second: Toxic Fx_strip90_89
+  - first:
+      213: -2446109956061078429
+    second: Toxic Fx_strip90_90
+  - first:
+      213: 541073767486726915
+    second: Toxic Fx_strip90_91
+  - first:
+      213: -1765078561326478486
+    second: Toxic Fx_strip90_92
+  - first:
+      213: 5780987196341667433
+    second: Toxic Fx_strip90_93
+  - first:
+      213: 6090891002355986827
+    second: Toxic Fx_strip90_94
+  - first:
+      213: -4614671100824156832
+    second: Toxic Fx_strip90_95
+  - first:
+      213: 8749339355316965800
+    second: Toxic Fx_strip90_96
+  - first:
+      213: -2622595703567470703
+    second: Toxic Fx_strip90_97
+  - first:
+      213: 1350913008678875347
+    second: Toxic Fx_strip90_98
+  - first:
+      213: -2859409453333998074
+    second: Toxic Fx_strip90_99
+  - first:
+      213: -8577576807708257451
+    second: Toxic Fx_strip90_100
+  - first:
+      213: 7657382866070853737
+    second: Toxic Fx_strip90_101
+  - first:
+      213: 3306298547118665805
+    second: Toxic Fx_strip90_102
+  - first:
+      213: -8200270876363302350
+    second: Toxic Fx_strip90_103
+  - first:
+      213: -7719386411927241717
+    second: Toxic Fx_strip90_104
+  - first:
+      213: -2580286408643549965
+    second: Toxic Fx_strip90_105
+  - first:
+      213: 1305282211695956651
+    second: Toxic Fx_strip90_106
+  - first:
+      213: -6186728658019699915
+    second: Toxic Fx_strip90_107
+  - first:
+      213: 7639578941747441033
+    second: Toxic Fx_strip90_108
+  - first:
+      213: 4342794498666527695
+    second: Toxic Fx_strip90_109
+  - first:
+      213: 6686549891358896779
+    second: Toxic Fx_strip90_110
+  - first:
+      213: -8606418803021964828
+    second: Toxic Fx_strip90_111
+  - first:
+      213: 7967115765085126958
+    second: Toxic Fx_strip90_112
+  - first:
+      213: -4220565588001018638
+    second: Toxic Fx_strip90_113
+  - first:
+      213: 2225349249069639576
+    second: Toxic Fx_strip90_114
+  - first:
+      213: -663626628141253095
+    second: Toxic Fx_strip90_115
+  - first:
+      213: -3256142340385426751
+    second: Toxic Fx_strip90_116
+  - first:
+      213: 5419188028878543462
+    second: Toxic Fx_strip90_117
+  - first:
+      213: -8538983572754331068
+    second: Toxic Fx_strip90_118
+  - first:
+      213: -8254177721081496066
+    second: Toxic Fx_strip90_119
+  - first:
+      213: -422651242972761192
+    second: Toxic Fx_strip90_120
+  - first:
+      213: 4744289109942962620
+    second: Toxic Fx_strip90_121
+  - first:
+      213: 7426037946355564909
+    second: Toxic Fx_strip90_122
+  - first:
+      213: 6306083411102655841
+    second: Toxic Fx_strip90_123
+  - first:
+      213: -431531551014737530
+    second: Toxic Fx_strip90_124
+  - first:
+      213: -1723221764876998084
+    second: Toxic Fx_strip90_125
+  - first:
+      213: -5257846823076404354
+    second: Toxic Fx_strip90_126
+  - first:
+      213: 5347255093759119663
+    second: Toxic Fx_strip90_127
+  - first:
+      213: -4466070549831153226
+    second: Toxic Fx_strip90_128
+  - first:
+      213: 6686725546001000284
+    second: Toxic Fx_strip90_129
+  - first:
+      213: -5205525552395995310
+    second: Toxic Fx_strip90_130
+  - first:
+      213: -6251131757820375036
+    second: Toxic Fx_strip90_131
+  - first:
+      213: 2382981681088763888
+    second: Toxic Fx_strip90_132
+  - first:
+      213: 4363812417184254404
+    second: Toxic Fx_strip90_133
+  - first:
+      213: -3213654821183507116
+    second: Toxic Fx_strip90_134
+  - first:
+      213: 2700693473740035691
+    second: Toxic Fx_strip90_135
+  - first:
+      213: -5539205677322977987
+    second: Toxic Fx_strip90_136
+  - first:
+      213: 5343893602934693092
+    second: Toxic Fx_strip90_137
+  - first:
+      213: 493038936677445536
+    second: Toxic Fx_strip90_138
+  - first:
+      213: 5979720833408445168
+    second: Toxic Fx_strip90_139
+  - first:
+      213: -3716539759112255632
+    second: Toxic Fx_strip90_140
+  - first:
+      213: 2091831927924671286
+    second: Toxic Fx_strip90_141
+  - first:
+      213: -7323988728387469473
+    second: Toxic Fx_strip90_142
+  - first:
+      213: 7374772281981824791
+    second: Toxic Fx_strip90_143
+  - first:
+      213: 5188310962375237041
+    second: Toxic Fx_strip90_144
+  - first:
+      213: -8482868242305088416
+    second: Toxic Fx_strip90_145
+  - first:
+      213: -2284424608546445782
+    second: Toxic Fx_strip90_146
+  - first:
+      213: 5056786269427619824
+    second: Toxic Fx_strip90_147
+  - first:
+      213: -2577195144768378094
+    second: Toxic Fx_strip90_148
+  - first:
+      213: 4076987963216010374
+    second: Toxic Fx_strip90_149
+  - first:
+      213: -7219607128369216256
+    second: Toxic Fx_strip90_150
+  - first:
+      213: -2242923440553702846
+    second: Toxic Fx_strip90_151
+  - first:
+      213: -263326770808049853
+    second: Toxic Fx_strip90_152
+  - first:
+      213: -4366773287527076565
+    second: Toxic Fx_strip90_153
+  - first:
+      213: 7595131867369843155
+    second: Toxic Fx_strip90_154
+  - first:
+      213: 6752642016641812092
+    second: Toxic Fx_strip90_155
+  - first:
+      213: 3567389788168468051
+    second: Toxic Fx_strip90_156
+  - first:
+      213: 1096293538028227271
+    second: Toxic Fx_strip90_157
+  - first:
+      213: 6047037321069053101
+    second: Toxic Fx_strip90_158
+  - first:
+      213: -6943832850496183790
+    second: Toxic Fx_strip90_159
+  - first:
+      213: -5905923721566704911
+    second: Toxic Fx_strip90_160
+  - first:
+      213: 1296708948065178983
+    second: Toxic Fx_strip90_161
+  - first:
+      213: 4527675306362886902
+    second: Toxic Fx_strip90_162
+  - first:
+      213: 1575265044125221383
+    second: Toxic Fx_strip90_163
+  - first:
+      213: 6487104684527557632
+    second: Toxic Fx_strip90_164
+  - first:
+      213: 935551238899933730
+    second: Toxic Fx_strip90_165
+  - first:
+      213: 7189528443215050679
+    second: Toxic Fx_strip90_166
+  - first:
+      213: 1680076409910814305
+    second: Toxic Fx_strip90_167
+  - first:
+      213: 5591861325155662840
+    second: Toxic Fx_strip90_168
+  - first:
+      213: -6041724397633100483
+    second: Toxic Fx_strip90_169
+  - first:
+      213: 4545170038906772738
+    second: Toxic Fx_strip90_170
+  - first:
+      213: 2099047650330483986
+    second: Toxic Fx_strip90_171
+  - first:
+      213: 4524154125910603264
+    second: Toxic Fx_strip90_172
+  - first:
+      213: -3283016817058773450
+    second: Toxic Fx_strip90_173
+  - first:
+      213: 8085598633352926850
+    second: Toxic Fx_strip90_174
+  - first:
+      213: 8439223942032501268
+    second: Toxic Fx_strip90_175
+  - first:
+      213: -5942887026518401120
+    second: Toxic Fx_strip90_176
+  - first:
+      213: -4394268825531994879
+    second: Toxic Fx_strip90_177
+  - first:
+      213: -7018046834198840321
+    second: Toxic Fx_strip90_178
+  - first:
+      213: 278930963276391057
+    second: Toxic Fx_strip90_179
+  - first:
+      213: 5520340895870434483
+    second: Toxic Fx_strip90_180
+  - first:
+      213: 5299827993689798202
+    second: Toxic Fx_strip90_181
+  - first:
+      213: 743893630877247116
+    second: Toxic Fx_strip90_182
+  - first:
+      213: -6654030214179218532
+    second: Toxic Fx_strip90_183
+  - first:
+      213: -4817762173891048622
+    second: Toxic Fx_strip90_184
+  - first:
+      213: -6327477795859588075
+    second: Toxic Fx_strip90_185
+  - first:
+      213: -4404759876576769910
+    second: Toxic Fx_strip90_186
+  - first:
+      213: 2464164418891588745
+    second: Toxic Fx_strip90_187
+  - first:
+      213: 2312623650975346698
+    second: Toxic Fx_strip90_188
+  - first:
+      213: 629939222980294094
+    second: Toxic Fx_strip90_189
+  - first:
+      213: 1759042010591083875
+    second: Toxic Fx_strip90_190
+  - first:
+      213: -8090901314873863131
+    second: Toxic Fx_strip90_191
+  - first:
+      213: 2697396243136185568
+    second: Toxic Fx_strip90_192
+  - first:
+      213: 1476843165565192363
+    second: Toxic Fx_strip90_193
+  - first:
+      213: 8453842299486571689
+    second: Toxic Fx_strip90_194
+  - first:
+      213: -9174795725030668743
+    second: Toxic Fx_strip90_195
+  - first:
+      213: -7871330900316228415
+    second: Toxic Fx_strip90_196
+  - first:
+      213: 8188651430879020884
+    second: Toxic Fx_strip90_197
+  - first:
+      213: -7519120721021715015
+    second: Toxic Fx_strip90_198
+  - first:
+      213: 1677854149030500335
+    second: Toxic Fx_strip90_199
+  - first:
+      213: 7337997309760348096
+    second: Toxic Fx_strip90_200
+  - first:
+      213: 1971836460181483289
+    second: Toxic Fx_strip90_201
+  - first:
+      213: -7674694393727221032
+    second: Toxic Fx_strip90_202
+  - first:
+      213: -2756816493557872052
+    second: Toxic Fx_strip90_203
+  - first:
+      213: -6119290792207602514
+    second: Toxic Fx_strip90_204
+  - first:
+      213: -2574705510758887529
+    second: Toxic Fx_strip90_205
+  - first:
+      213: 768848920787716270
+    second: Toxic Fx_strip90_206
+  - first:
+      213: -902395610684381655
+    second: Toxic Fx_strip90_207
+  - first:
+      213: 5464127495015637765
+    second: Toxic Fx_strip90_208
+  - first:
+      213: -6746590128702854531
+    second: Toxic Fx_strip90_209
+  - first:
+      213: -4685644693344445930
+    second: Toxic Fx_strip90_210
+  - first:
+      213: -168144832082246136
+    second: Toxic Fx_strip90_211
+  - first:
+      213: 2982767837512534016
+    second: Toxic Fx_strip90_212
+  - first:
+      213: -3022152351778415928
+    second: Toxic Fx_strip90_213
+  - first:
+      213: -2270504674535933017
+    second: Toxic Fx_strip90_214
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 5
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1a20c28a53cd870800000000000000
+      internalID: 8708894775836844531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 8
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c306c511679fef0800000000000000
+      internalID: -73898101938570123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_2
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 5
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb57904cb82f50150800000000000000
+      internalID: 5838339174059046331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_3
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 5
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dd7ade12dee30e0800000000000000
+      internalID: -2288130830680728276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 8
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45dd16d44c34aae0800000000000000
+      internalID: -1539038906306144950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 6
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab09f60d20c0be60800000000000000
+      internalID: 7976086239696194472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_6
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e600688cf106abf0800000000000000
+      internalID: -313560939924289819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_7
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 6
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845de3487dc49b020800000000000000
+      internalID: 2358000368425555272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_8
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1923169ecaf6b00800000000000000
+      internalID: 824067375190151642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_9
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 6
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b5a4a6790a84380800000000000000
+      internalID: -8986756484234060900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_10
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 6
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4727c6eff0146300800000000000000
+      internalID: 244338971059365706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_11
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec10513d92ec68c00800000000000000
+      internalID: 902635454364713422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_12
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 7
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c256833f29392fb0800000000000000
+      internalID: -4672140263529491773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_13
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 10
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a38ccb4a90d18960800000000000000
+      internalID: 7602587007093343143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_14
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 7
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40a808812694c150800000000000000
+      internalID: 5891999283267805260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_15
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 10
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40387b1b8e1b42c50800000000000000
+      internalID: 6639627363623076612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_16
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 7
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4751699064dc4f90800000000000000
+      internalID: -6967961012093757619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_17
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 7
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6c12a289830e990800000000000000
+      internalID: -7358819564930349376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 10
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59457b032e8629b80800000000000000
+      internalID: -8389527835148594027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_19
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 8
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700e6e9efa2615b30800000000000000
+      internalID: 4274306029034332167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_20
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 11
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a49baf6222ea6f10800000000000000
+      internalID: 2263870400237376676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_21
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 8
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9106e4a4044c9cd90800000000000000
+      internalID: -7076909559032422375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_22
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 11
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e3470de59e54dd0800000000000000
+      internalID: -2502337424500965738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_23
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 8
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26555bfe068885cb0800000000000000
+      internalID: -4874996646708685470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_24
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 8
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84eb94125d710e7d0800000000000000
+      internalID: -2891284756617904568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_25
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 11
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc88978148dbfdc50800000000000000
+      internalID: 6692275946339797195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_26
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 9
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90db32c037c744dd0800000000000000
+      internalID: -2502738659344401143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_27
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93343fab4ae07da70800000000000000
+      internalID: 8851559693293929273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_28
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 9
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845eebeaf7cee8020800000000000000
+      internalID: 2346072489043354952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_29
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4a275b7086aa920800000000000000
+      internalID: 3002326483914106018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_30
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 9
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591687aff229953e0800000000000000
+      internalID: -2064458219409350251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_31
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 9
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f581f257124f4aa0800000000000000
+      internalID: -6174643896158419464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_32
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503b33533e257d130800000000000000
+      internalID: 3591430363654894341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_33
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 10
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2214969974f535cf0800000000000000
+      internalID: -264763191963598558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_34
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f10a24365dcfdb0800000000000000
+      internalID: -4756692484113817740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_35
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 10
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2e2dc81ac1d0500800000000000000
+      internalID: 363978625064821461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_36
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a518842eee649a2f0800000000000000
+      internalID: -961159053654326950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_37
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 10
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489e069a4d799f250800000000000000
+      internalID: 5978976919941605764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_38
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8d6b4ec5fc0eb40800000000000000
+      internalID: 5467597945508911333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_39
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 10
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8c7b6f5b2372590800000000000000
+      internalID: -7699129280856864568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_40
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead244c85939f81d0800000000000000
+      internalID: -3346293727600300626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_41
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c374442c98c62bc20800000000000000
+      internalID: 3220756022448899900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_42
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 11
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef4fa6419fd0ab90800000000000000
+      internalID: -7232535186507870237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 2
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f315e7ae1a6b38ab0800000000000000
+      internalID: -5006957554165722817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_44
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 11
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2b1aaf55bf3c330800000000000000
+      internalID: 3730101263088595644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_45
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 2
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310ac591150ef9770800000000000000
+      internalID: 8619854850732892179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_46
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 11
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c991a0b349442d4b0800000000000000
+      internalID: -5417191998336919140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_47
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 0
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fd13457254458a0800000000000000
+      internalID: -6317348342075367664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_48
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 11
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f148b5872a16a75b0800000000000000
+      internalID: -5369872255254035425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_49
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2aa65e756393caf0800000000000000
+      internalID: -377295879648400853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_50
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 12
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cba010755e71db0800000000000000
+      internalID: -4821132714234430317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_51
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446331745bacb02c0800000000000000
+      internalID: -4464251725677382076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_52
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 12
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e1fa600c144eb70800000000000000
+      internalID: 8927332654356831886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_53
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a76e16a83fb34c0800000000000000
+      internalID: -4306580842976216479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_54
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 12
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d611eb09b891b930800000000000000
+      internalID: 4157271851575350993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_55
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19487d7d6bae42ab0800000000000000
+      internalID: -5033640412467198831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_56
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 12
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a8e7020da5aa130800000000000000
+      internalID: 3578772703844141670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_57
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43cae4e15900b640800000000000000
+      internalID: 5093581425893622606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_58
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 13
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd0b8744acef93e0800000000000000
+      internalID: -2044655515483828780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_59
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8bed3e8f84c8ca0800000000000000
+      internalID: -6013351168634341209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_60
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beacd0850c6f9a120800000000000000
+      internalID: 2425741180287175403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_61
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 2
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326a82619134fe400800000000000000
+      internalID: 355576670610564643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_62
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 15
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73657b6cd613f3f0800000000000000
+      internalID: -868325167200902273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_63
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 2
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed791c6cc12c85600800000000000000
+      internalID: 457328791027554270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_64
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 15
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa38dda42809d5a0800000000000000
+      internalID: -6496152033876755798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_65
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f19242be5dbc910800000000000000
+      internalID: 1858814477121167184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_66
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 2
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1efa619cdfcb1c60800000000000000
+      internalID: 7790048526706867740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_67
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96ed94b25e4feca0800000000000000
+      internalID: -5985479262627567973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_68
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 3
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a840a582a5ff35950800000000000000
+      internalID: 6436769055131698314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_69
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e77b25478ec64830800000000000000
+      internalID: 4055155594870093793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_70
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 3
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2677d355cc040c0800000000000000
+      internalID: -4593446953442385191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_71
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 3
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2e64db3b1640100800000000000000
+      internalID: 73290918547350215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_72
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 3
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e5888e2f4bdda70800000000000000
+      internalID: 8853431397856599649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_73
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 4
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef30efb24702c1a0800000000000000
+      internalID: -6790857304852906009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_74
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 4
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec5750eb004ba840800000000000000
+      internalID: 5236349411500973295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_75
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 4
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630130697dfce37a0800000000000000
+      internalID: -6395445895977824202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_76
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad94e74610100aeb0800000000000000
+      internalID: -4710764104736945702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_77
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7217938b2ddd78cd0800000000000000
+      internalID: -2555830366405824217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_78
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16e8b06978228da0800000000000000
+      internalID: -5944144056396749285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_79
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638513ad7448cb530800000000000000
+      internalID: 3872115223769995318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_80
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4675332cf97d98a40800000000000000
+      internalID: 5371061111773943652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_81
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 2
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232e07069489a9710800000000000000
+      internalID: 1700839250203828786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_82
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 2
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fabf984a29378190800000000000000
+      internalID: -7960330962584225037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_83
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 2
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea442d286932fd310800000000000000
+      internalID: 1431902335873991854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_84
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 2
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c890a1bf693a0ff0800000000000000
+      internalID: -69179692386576187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_85
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 3
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8c844a019dc2170800000000000000
+      internalID: 8155131690760063217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_86
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 0
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b75358f49935b6c0800000000000000
+      internalID: -4128330171431037005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_87
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c747b360acaeede10800000000000000
+      internalID: 2224473419376456828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_88
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625bee53b86306cd0800000000000000
+      internalID: -2566991816067992282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_89
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce051e2e6ea054380800000000000000
+      internalID: -8987765494582783764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_90
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cde6b74fbad0ed0800000000000000
+      internalID: -2446109956061078429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_91
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303245c89b7428700800000000000000
+      internalID: 541073767486726915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_92
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 0
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b4a77766e2187e0800000000000000
+      internalID: -1765078561326478486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_93
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 1
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966c601e9313a3050800000000000000
+      internalID: 5780987196341667433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_94
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 0
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b813d018811378450800000000000000
+      internalID: 6090891002355986827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_95
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0658d18551565ffb0800000000000000
+      internalID: -4614671100824156832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_96
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 0
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a15305a9c5eb6970800000000000000
+      internalID: 8749339355316965800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_97
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 1
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f256b4a1baa9bd0800000000000000
+      internalID: -2622595703567470703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_98
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 1
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d032c459386fb210800000000000000
+      internalID: 1350913008678875347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_99
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 0
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60612a280465158d0800000000000000
+      internalID: -2859409453333998074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_100
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 2
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5539beed65356f880800000000000000
+      internalID: -8577576807708257451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_101
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968d059652d744a60800000000000000
+      internalID: 7657382866070853737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_102
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40f566d20552ed20800000000000000
+      internalID: 3306298547118665805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_103
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 1
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a5268b519c23e80800000000000000
+      internalID: -8200270876363302350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_104
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 2
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c791915fa3fd490800000000000000
+      internalID: -7719386411927241717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_105
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 2
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4680aae2bf03cd0800000000000000
+      internalID: -2580286408643549965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_106
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 1
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba216cf714b4d1210800000000000000
+      internalID: 1305282211695956651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_107
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 3
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533b1017013542aa0800000000000000
+      internalID: -6186728658019699915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_108
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 1
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d2960429c350a60800000000000000
+      internalID: 7639578941747441033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_109
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 3
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbf9816694b44c30800000000000000
+      internalID: 4342794498666527695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_110
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 0
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82bf5703b56bcc50800000000000000
+      internalID: 6686549891358896779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_111
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 3
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e912a982bbdf8880800000000000000
+      internalID: -8606418803021964828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_112
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 4
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e214056a391e09e60800000000000000
+      internalID: 7967115765085126958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_113
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 4
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc26ff85f98d65c0800000000000000
+      internalID: -4220565588001018638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_114
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 1
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8976af30a5702ee10800000000000000
+      internalID: 2225349249069639576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_115
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 4
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e762609135ac6f0800000000000000
+      internalID: -663626628141253095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_116
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 5
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2b73f0bcbdfc2d0800000000000000
+      internalID: -3256142340385426751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_117
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 5
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ada58dcc2d43b40800000000000000
+      internalID: 5419188028878543462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_118
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 2
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a051b9eaf6f7980800000000000000
+      internalID: -8538983572754331068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_119
+      rect:
+        serializedVersion: 2
+        x: 2178
+        y: 5
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd7efd5815437d80800000000000000
+      internalID: -8254177721081496066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_120
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 6
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8933bbe0fe0722af0800000000000000
+      internalID: -422651242972761192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_121
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 6
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb987e52fc917d140800000000000000
+      internalID: 4744289109942962620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_122
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 3
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d614819da269e0760800000000000000
+      internalID: 7426037946355564909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_123
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 3
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165e1ca8375b38750800000000000000
+      internalID: 6306083411102655841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_124
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 4
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689a4683754e20af0800000000000000
+      internalID: -431531551014737530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_125
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 7
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ae8435fe2e518e0800000000000000
+      internalID: -1723221764876998084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_126
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 4
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e736d13fb206807b0800000000000000
+      internalID: -5257846823076404354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_127
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 7
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2119e24d24453a40800000000000000
+      internalID: 5347255093759119663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_128
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 4
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b90b774f745502c0800000000000000
+      internalID: -4466070549831153226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_129
+      rect:
+        serializedVersion: 2
+        x: 2383
+        y: 4
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c576befc4750ccc50800000000000000
+      internalID: 6686725546001000284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_130
+      rect:
+        serializedVersion: 2
+        x: 2394
+        y: 7
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257b734171242c7b0800000000000000
+      internalID: -5205525552395995310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_131
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 5
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40014f249c48f39a0800000000000000
+      internalID: -6251131757820375036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_132
+      rect:
+        serializedVersion: 2
+        x: 2421
+        y: 8
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f71f8f963d021120800000000000000
+      internalID: 2382981681088763888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_133
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9c4b0e5406f8c30800000000000000
+      internalID: 4363812417184254404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_134
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455b2a087fdc663d0800000000000000
+      internalID: -3213654821183507116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_135
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 2
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b669d7dc76aca7520800000000000000
+      internalID: 2700693473740035691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_136
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 0
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d3651d8c9c023b0800000000000000
+      internalID: -5539205677322977987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_137
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec97603be2592a40800000000000000
+      internalID: 5343893602934693092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_138
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 2
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af6819fc40a7d600800000000000000
+      internalID: 493038936677445536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_139
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 3
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa20538a6c3cf250800000000000000
+      internalID: 5979720833408445168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_140
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0778f78b7c23c6cc0800000000000000
+      internalID: -3716539759112255632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_141
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63345c13e0ea70d10800000000000000
+      internalID: 2091831927924671286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_142
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 2
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fff714e07fb5a90800000000000000
+      internalID: -7323988728387469473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_143
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f6ce63154785660800000000000000
+      internalID: 7374772281981824791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_144
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd14a8d455900840800000000000000
+      internalID: 5188310962375237041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_145
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06486fc174cc64a80800000000000000
+      internalID: -8482868242305088416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_146
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26ad630ce71c40e0800000000000000
+      internalID: -2284424608546445782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_147
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f75e4ee1505d2640800000000000000
+      internalID: 5056786269427619824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_148
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b283f9ba6fb3cd0800000000000000
+      internalID: -2577195144768378094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_149
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 2
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c9805a3fe549830800000000000000
+      internalID: 4076987963216010374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_150
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005ccaf519dcecb90800000000000000
+      internalID: -7219607128369216256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_151
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 2
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a466ba3098fd0e0800000000000000
+      internalID: -2242923440553702846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_152
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 2
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fa22672b9785cf0800000000000000
+      internalID: -263326770808049853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_153
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 2
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2da846c4da1663c0800000000000000
+      internalID: -4366773287527076565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_154
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d924d05134576960800000000000000
+      internalID: 7595131867369843155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_155
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 0
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c760059132436bd50800000000000000
+      internalID: 6752642016641812092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_156
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356332b8c1ae18130800000000000000
+      internalID: 3567389788168468051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_157
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 0
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca8ab71a21d63f00800000000000000
+      internalID: 1096293538028227271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_158
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 0
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4c9d9a7646be350800000000000000
+      internalID: 6047037321069053101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_159
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212ac7effcc82af90800000000000000
+      internalID: -6943832850496183790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_160
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faa6798aa1f90ea0800000000000000
+      internalID: -5905923721566704911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_161
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765de720be5def110800000000000000
+      internalID: 1296708948065178983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_162
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa5116d3b885de30800000000000000
+      internalID: 4527675306362886902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_163
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7028c2626377cd510800000000000000
+      internalID: 1575265044125221383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_164
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c99062753d60a50800000000000000
+      internalID: 6487104684527557632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_165
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222aecf15eebbfc00800000000000000
+      internalID: 935551238899933730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_166
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b77660070656c360800000000000000
+      internalID: 7189528443215050679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_167
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1666f38e794d05710800000000000000
+      internalID: 1680076409910814305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_168
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbf52f8f384a9d40800000000000000
+      internalID: 5591861325155662840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_169
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35a448bbab772ca0800000000000000
+      internalID: -6041724397633100483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_170
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d59cca110b31f30800000000000000
+      internalID: 4545170038906772738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_171
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d119c77b0512d10800000000000000
+      internalID: 2099047650330483986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_172
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006f400253609ce30800000000000000
+      internalID: 4524154125910603264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_173
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636049b59916072d0800000000000000
+      internalID: -3283016817058773450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_174
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28692612e11d53070800000000000000
+      internalID: 8085598633352926850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_175
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 1
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aa1dc56752e1570800000000000000
+      internalID: 8439223942032501268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_176
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afd7147cbf968da0800000000000000
+      internalID: -5942887026518401120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_177
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 2
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10da796f8cb6403c0800000000000000
+      internalID: -4394268825531994879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_178
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 2
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbf5866693ea9e90800000000000000
+      internalID: -7018046834198840321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_179
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 2
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19262f6bb36fed300800000000000000
+      internalID: 278930963276391057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_180
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 2
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc3b69fbc03c9c40800000000000000
+      internalID: 5520340895870434483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_181
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 3
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a363d860b75cc8940800000000000000
+      internalID: 5299827993689798202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_182
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 3
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c862d13e057d25a00800000000000000
+      internalID: 743893630877247116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_183
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 0
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b912756c228a3a0800000000000000
+      internalID: -6654030214179218532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_184
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 0
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b09e414ded32db0800000000000000
+      internalID: -4817762173891048622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_185
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c1e9518784038a0800000000000000
+      internalID: -6327477795859588075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_186
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 1
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a888fbbca362fd2c0800000000000000
+      internalID: -4404759876576769910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_187
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 1
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984a038bb78723220800000000000000
+      internalID: 2464164418891588745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_188
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 2
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a007d8f25f6181020800000000000000
+      internalID: 2312623650975346698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_189
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 2
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec573dfb26efdb800800000000000000
+      internalID: 629939222980294094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_190
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 2
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d354a836f596810800000000000000
+      internalID: 1759042010591083875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_191
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 3
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524d33e1f1857bf80800000000000000
+      internalID: -8090901314873863131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_192
+      rect:
+        serializedVersion: 2
+        x: 2221
+        y: 3
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e40b9a77931f6520800000000000000
+      internalID: 2697396243136185568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_193
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba80a70d80dce7410800000000000000
+      internalID: 1476843165565192363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_194
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 6
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac8110f7c4125570800000000000000
+      internalID: 8453842299486571689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_195
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93646c2f5e39ca080800000000000000
+      internalID: -9174795725030668743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_196
+      rect:
+        serializedVersion: 2
+        x: 2321
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c47811104a63c290800000000000000
+      internalID: -7871330900316228415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_197
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457c90f471fe3a170800000000000000
+      internalID: 8188651430879020884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_198
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 1
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdb830da87b6a790800000000000000
+      internalID: -7519120721021715015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_199
+      rect:
+        serializedVersion: 2
+        x: 2402
+        y: 1
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7d0e9757fe84710800000000000000
+      internalID: 1677854149030500335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_200
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf9903ccadc5d560800000000000000
+      internalID: 7337997309760348096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_201
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fe74430de5d5b10800000000000000
+      internalID: 1971836460181483289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_202
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d205367c120e7590800000000000000
+      internalID: -7674694393727221032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_203
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a8b8e5102ddb9d0800000000000000
+      internalID: -2756816493557872052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_204
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaca5252279e31ba0800000000000000
+      internalID: -6119290792207602514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_205
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fc9f5bafec44cd0800000000000000
+      internalID: -2574705510758887529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_206
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea88e7915008baa00800000000000000
+      internalID: 768848920787716270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_207
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926294229fb0a73f0800000000000000
+      internalID: -902395610684381655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_208
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5032adba10b74db40800000000000000
+      internalID: 5464127495015637765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_209
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a628dd50c4f52a0800000000000000
+      internalID: -6746590128702854531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_210
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a928d1afe39feb0800000000000000
+      internalID: -4685644693344445930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_211
+      rect:
+        serializedVersion: 2
+        x: 2186
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8068be48a21aaadf0800000000000000
+      internalID: -168144832082246136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_212
+      rect:
+        serializedVersion: 2
+        x: 2213
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008056a7b8be46920800000000000000
+      internalID: 2982767837512534016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_213
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cad227b2782f06d0800000000000000
+      internalID: -3022152351778415928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Fx_strip90_214
+      rect:
+        serializedVersion: 2
+        x: 2424
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abfb65370c8d70e0800000000000000
+      internalID: -2270504674535933017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Toxic Fx_strip90_0: 8708894775836844531
+      Toxic Fx_strip90_1: -73898101938570123
+      Toxic Fx_strip90_10: 244338971059365706
+      Toxic Fx_strip90_100: -8577576807708257451
+      Toxic Fx_strip90_101: 7657382866070853737
+      Toxic Fx_strip90_102: 3306298547118665805
+      Toxic Fx_strip90_103: -8200270876363302350
+      Toxic Fx_strip90_104: -7719386411927241717
+      Toxic Fx_strip90_105: -2580286408643549965
+      Toxic Fx_strip90_106: 1305282211695956651
+      Toxic Fx_strip90_107: -6186728658019699915
+      Toxic Fx_strip90_108: 7639578941747441033
+      Toxic Fx_strip90_109: 4342794498666527695
+      Toxic Fx_strip90_11: 902635454364713422
+      Toxic Fx_strip90_110: 6686549891358896779
+      Toxic Fx_strip90_111: -8606418803021964828
+      Toxic Fx_strip90_112: 7967115765085126958
+      Toxic Fx_strip90_113: -4220565588001018638
+      Toxic Fx_strip90_114: 2225349249069639576
+      Toxic Fx_strip90_115: -663626628141253095
+      Toxic Fx_strip90_116: -3256142340385426751
+      Toxic Fx_strip90_117: 5419188028878543462
+      Toxic Fx_strip90_118: -8538983572754331068
+      Toxic Fx_strip90_119: -8254177721081496066
+      Toxic Fx_strip90_12: -4672140263529491773
+      Toxic Fx_strip90_120: -422651242972761192
+      Toxic Fx_strip90_121: 4744289109942962620
+      Toxic Fx_strip90_122: 7426037946355564909
+      Toxic Fx_strip90_123: 6306083411102655841
+      Toxic Fx_strip90_124: -431531551014737530
+      Toxic Fx_strip90_125: -1723221764876998084
+      Toxic Fx_strip90_126: -5257846823076404354
+      Toxic Fx_strip90_127: 5347255093759119663
+      Toxic Fx_strip90_128: -4466070549831153226
+      Toxic Fx_strip90_129: 6686725546001000284
+      Toxic Fx_strip90_13: 7602587007093343143
+      Toxic Fx_strip90_130: -5205525552395995310
+      Toxic Fx_strip90_131: -6251131757820375036
+      Toxic Fx_strip90_132: 2382981681088763888
+      Toxic Fx_strip90_133: 4363812417184254404
+      Toxic Fx_strip90_134: -3213654821183507116
+      Toxic Fx_strip90_135: 2700693473740035691
+      Toxic Fx_strip90_136: -5539205677322977987
+      Toxic Fx_strip90_137: 5343893602934693092
+      Toxic Fx_strip90_138: 493038936677445536
+      Toxic Fx_strip90_139: 5979720833408445168
+      Toxic Fx_strip90_14: 5891999283267805260
+      Toxic Fx_strip90_140: -3716539759112255632
+      Toxic Fx_strip90_141: 2091831927924671286
+      Toxic Fx_strip90_142: -7323988728387469473
+      Toxic Fx_strip90_143: 7374772281981824791
+      Toxic Fx_strip90_144: 5188310962375237041
+      Toxic Fx_strip90_145: -8482868242305088416
+      Toxic Fx_strip90_146: -2284424608546445782
+      Toxic Fx_strip90_147: 5056786269427619824
+      Toxic Fx_strip90_148: -2577195144768378094
+      Toxic Fx_strip90_149: 4076987963216010374
+      Toxic Fx_strip90_15: 6639627363623076612
+      Toxic Fx_strip90_150: -7219607128369216256
+      Toxic Fx_strip90_151: -2242923440553702846
+      Toxic Fx_strip90_152: -263326770808049853
+      Toxic Fx_strip90_153: -4366773287527076565
+      Toxic Fx_strip90_154: 7595131867369843155
+      Toxic Fx_strip90_155: 6752642016641812092
+      Toxic Fx_strip90_156: 3567389788168468051
+      Toxic Fx_strip90_157: 1096293538028227271
+      Toxic Fx_strip90_158: 6047037321069053101
+      Toxic Fx_strip90_159: -6943832850496183790
+      Toxic Fx_strip90_16: -6967961012093757619
+      Toxic Fx_strip90_160: -5905923721566704911
+      Toxic Fx_strip90_161: 1296708948065178983
+      Toxic Fx_strip90_162: 4527675306362886902
+      Toxic Fx_strip90_163: 1575265044125221383
+      Toxic Fx_strip90_164: 6487104684527557632
+      Toxic Fx_strip90_165: 935551238899933730
+      Toxic Fx_strip90_166: 7189528443215050679
+      Toxic Fx_strip90_167: 1680076409910814305
+      Toxic Fx_strip90_168: 5591861325155662840
+      Toxic Fx_strip90_169: -6041724397633100483
+      Toxic Fx_strip90_17: -7358819564930349376
+      Toxic Fx_strip90_170: 4545170038906772738
+      Toxic Fx_strip90_171: 2099047650330483986
+      Toxic Fx_strip90_172: 4524154125910603264
+      Toxic Fx_strip90_173: -3283016817058773450
+      Toxic Fx_strip90_174: 8085598633352926850
+      Toxic Fx_strip90_175: 8439223942032501268
+      Toxic Fx_strip90_176: -5942887026518401120
+      Toxic Fx_strip90_177: -4394268825531994879
+      Toxic Fx_strip90_178: -7018046834198840321
+      Toxic Fx_strip90_179: 278930963276391057
+      Toxic Fx_strip90_18: -8389527835148594027
+      Toxic Fx_strip90_180: 5520340895870434483
+      Toxic Fx_strip90_181: 5299827993689798202
+      Toxic Fx_strip90_182: 743893630877247116
+      Toxic Fx_strip90_183: -6654030214179218532
+      Toxic Fx_strip90_184: -4817762173891048622
+      Toxic Fx_strip90_185: -6327477795859588075
+      Toxic Fx_strip90_186: -4404759876576769910
+      Toxic Fx_strip90_187: 2464164418891588745
+      Toxic Fx_strip90_188: 2312623650975346698
+      Toxic Fx_strip90_189: 629939222980294094
+      Toxic Fx_strip90_19: 4274306029034332167
+      Toxic Fx_strip90_190: 1759042010591083875
+      Toxic Fx_strip90_191: -8090901314873863131
+      Toxic Fx_strip90_192: 2697396243136185568
+      Toxic Fx_strip90_193: 1476843165565192363
+      Toxic Fx_strip90_194: 8453842299486571689
+      Toxic Fx_strip90_195: -9174795725030668743
+      Toxic Fx_strip90_196: -7871330900316228415
+      Toxic Fx_strip90_197: 8188651430879020884
+      Toxic Fx_strip90_198: -7519120721021715015
+      Toxic Fx_strip90_199: 1677854149030500335
+      Toxic Fx_strip90_2: 5838339174059046331
+      Toxic Fx_strip90_20: 2263870400237376676
+      Toxic Fx_strip90_200: 7337997309760348096
+      Toxic Fx_strip90_201: 1971836460181483289
+      Toxic Fx_strip90_202: -7674694393727221032
+      Toxic Fx_strip90_203: -2756816493557872052
+      Toxic Fx_strip90_204: -6119290792207602514
+      Toxic Fx_strip90_205: -2574705510758887529
+      Toxic Fx_strip90_206: 768848920787716270
+      Toxic Fx_strip90_207: -902395610684381655
+      Toxic Fx_strip90_208: 5464127495015637765
+      Toxic Fx_strip90_209: -6746590128702854531
+      Toxic Fx_strip90_21: -7076909559032422375
+      Toxic Fx_strip90_210: -4685644693344445930
+      Toxic Fx_strip90_211: -168144832082246136
+      Toxic Fx_strip90_212: 2982767837512534016
+      Toxic Fx_strip90_213: -3022152351778415928
+      Toxic Fx_strip90_214: -2270504674535933017
+      Toxic Fx_strip90_22: -2502337424500965738
+      Toxic Fx_strip90_23: -4874996646708685470
+      Toxic Fx_strip90_24: -2891284756617904568
+      Toxic Fx_strip90_25: 6692275946339797195
+      Toxic Fx_strip90_26: -2502738659344401143
+      Toxic Fx_strip90_27: 8851559693293929273
+      Toxic Fx_strip90_28: 2346072489043354952
+      Toxic Fx_strip90_29: 3002326483914106018
+      Toxic Fx_strip90_3: -2288130830680728276
+      Toxic Fx_strip90_30: -2064458219409350251
+      Toxic Fx_strip90_31: -6174643896158419464
+      Toxic Fx_strip90_32: 3591430363654894341
+      Toxic Fx_strip90_33: -264763191963598558
+      Toxic Fx_strip90_34: -4756692484113817740
+      Toxic Fx_strip90_35: 363978625064821461
+      Toxic Fx_strip90_36: -961159053654326950
+      Toxic Fx_strip90_37: 5978976919941605764
+      Toxic Fx_strip90_38: 5467597945508911333
+      Toxic Fx_strip90_39: -7699129280856864568
+      Toxic Fx_strip90_4: -1539038906306144950
+      Toxic Fx_strip90_40: -3346293727600300626
+      Toxic Fx_strip90_41: 3220756022448899900
+      Toxic Fx_strip90_42: -7232535186507870237
+      Toxic Fx_strip90_43: -5006957554165722817
+      Toxic Fx_strip90_44: 3730101263088595644
+      Toxic Fx_strip90_45: 8619854850732892179
+      Toxic Fx_strip90_46: -5417191998336919140
+      Toxic Fx_strip90_47: -6317348342075367664
+      Toxic Fx_strip90_48: -5369872255254035425
+      Toxic Fx_strip90_49: -377295879648400853
+      Toxic Fx_strip90_5: 7976086239696194472
+      Toxic Fx_strip90_50: -4821132714234430317
+      Toxic Fx_strip90_51: -4464251725677382076
+      Toxic Fx_strip90_52: 8927332654356831886
+      Toxic Fx_strip90_53: -4306580842976216479
+      Toxic Fx_strip90_54: 4157271851575350993
+      Toxic Fx_strip90_55: -5033640412467198831
+      Toxic Fx_strip90_56: 3578772703844141670
+      Toxic Fx_strip90_57: 5093581425893622606
+      Toxic Fx_strip90_58: -2044655515483828780
+      Toxic Fx_strip90_59: -6013351168634341209
+      Toxic Fx_strip90_6: -313560939924289819
+      Toxic Fx_strip90_60: 2425741180287175403
+      Toxic Fx_strip90_61: 355576670610564643
+      Toxic Fx_strip90_62: -868325167200902273
+      Toxic Fx_strip90_63: 457328791027554270
+      Toxic Fx_strip90_64: -6496152033876755798
+      Toxic Fx_strip90_65: 1858814477121167184
+      Toxic Fx_strip90_66: 7790048526706867740
+      Toxic Fx_strip90_67: -5985479262627567973
+      Toxic Fx_strip90_68: 6436769055131698314
+      Toxic Fx_strip90_69: 4055155594870093793
+      Toxic Fx_strip90_7: 2358000368425555272
+      Toxic Fx_strip90_70: -4593446953442385191
+      Toxic Fx_strip90_71: 73290918547350215
+      Toxic Fx_strip90_72: 8853431397856599649
+      Toxic Fx_strip90_73: -6790857304852906009
+      Toxic Fx_strip90_74: 5236349411500973295
+      Toxic Fx_strip90_75: -6395445895977824202
+      Toxic Fx_strip90_76: -4710764104736945702
+      Toxic Fx_strip90_77: -2555830366405824217
+      Toxic Fx_strip90_78: -5944144056396749285
+      Toxic Fx_strip90_79: 3872115223769995318
+      Toxic Fx_strip90_8: 824067375190151642
+      Toxic Fx_strip90_80: 5371061111773943652
+      Toxic Fx_strip90_81: 1700839250203828786
+      Toxic Fx_strip90_82: -7960330962584225037
+      Toxic Fx_strip90_83: 1431902335873991854
+      Toxic Fx_strip90_84: -69179692386576187
+      Toxic Fx_strip90_85: 8155131690760063217
+      Toxic Fx_strip90_86: -4128330171431037005
+      Toxic Fx_strip90_87: 2224473419376456828
+      Toxic Fx_strip90_88: -2566991816067992282
+      Toxic Fx_strip90_89: -8987765494582783764
+      Toxic Fx_strip90_9: -8986756484234060900
+      Toxic Fx_strip90_90: -2446109956061078429
+      Toxic Fx_strip90_91: 541073767486726915
+      Toxic Fx_strip90_92: -1765078561326478486
+      Toxic Fx_strip90_93: 5780987196341667433
+      Toxic Fx_strip90_94: 6090891002355986827
+      Toxic Fx_strip90_95: -4614671100824156832
+      Toxic Fx_strip90_96: 8749339355316965800
+      Toxic Fx_strip90_97: -2622595703567470703
+      Toxic Fx_strip90_98: 1350913008678875347
+      Toxic Fx_strip90_99: -2859409453333998074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3214 @@
+fileFormatVersion: 2
+guid: ab1bda78d40766a438e36aebe2a113f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 358458508573223679
+    second: Toxic Waste_strip100_0
+  - first:
+      213: -5438103140663630641
+    second: Toxic Waste_strip100_1
+  - first:
+      213: -3223966225169614634
+    second: Toxic Waste_strip100_2
+  - first:
+      213: 257304716566373261
+    second: Toxic Waste_strip100_3
+  - first:
+      213: -6572527795677611577
+    second: Toxic Waste_strip100_4
+  - first:
+      213: -1226492214393210693
+    second: Toxic Waste_strip100_5
+  - first:
+      213: 2578490233718631545
+    second: Toxic Waste_strip100_6
+  - first:
+      213: 1860925127427154870
+    second: Toxic Waste_strip100_7
+  - first:
+      213: 4899005261140192445
+    second: Toxic Waste_strip100_8
+  - first:
+      213: 8776674033001177055
+    second: Toxic Waste_strip100_9
+  - first:
+      213: -1236838255172580313
+    second: Toxic Waste_strip100_10
+  - first:
+      213: 1270575859575582025
+    second: Toxic Waste_strip100_11
+  - first:
+      213: -2791876197773484350
+    second: Toxic Waste_strip100_12
+  - first:
+      213: 3286187301501515690
+    second: Toxic Waste_strip100_13
+  - first:
+      213: -9040586863168249692
+    second: Toxic Waste_strip100_14
+  - first:
+      213: 6632478340558878426
+    second: Toxic Waste_strip100_15
+  - first:
+      213: -2997963745654927633
+    second: Toxic Waste_strip100_16
+  - first:
+      213: -8385692384151425274
+    second: Toxic Waste_strip100_17
+  - first:
+      213: 6897909861592019740
+    second: Toxic Waste_strip100_18
+  - first:
+      213: 7474978619250479891
+    second: Toxic Waste_strip100_19
+  - first:
+      213: -5888480228829851020
+    second: Toxic Waste_strip100_20
+  - first:
+      213: 1974893001049621062
+    second: Toxic Waste_strip100_21
+  - first:
+      213: -4956547924257362459
+    second: Toxic Waste_strip100_22
+  - first:
+      213: -4276194366500094905
+    second: Toxic Waste_strip100_23
+  - first:
+      213: 6083748519796569882
+    second: Toxic Waste_strip100_24
+  - first:
+      213: -6137660666093744276
+    second: Toxic Waste_strip100_25
+  - first:
+      213: -4807119689437295607
+    second: Toxic Waste_strip100_26
+  - first:
+      213: 3140588894175216727
+    second: Toxic Waste_strip100_27
+  - first:
+      213: -1249396154003213525
+    second: Toxic Waste_strip100_28
+  - first:
+      213: 7823935583848808257
+    second: Toxic Waste_strip100_29
+  - first:
+      213: -2819518198836452578
+    second: Toxic Waste_strip100_30
+  - first:
+      213: -3993555206112001361
+    second: Toxic Waste_strip100_31
+  - first:
+      213: 1635216840401848224
+    second: Toxic Waste_strip100_32
+  - first:
+      213: 5555925011187405043
+    second: Toxic Waste_strip100_33
+  - first:
+      213: 4662384691081412630
+    second: Toxic Waste_strip100_34
+  - first:
+      213: 7236199254179800447
+    second: Toxic Waste_strip100_35
+  - first:
+      213: 5710065585984540861
+    second: Toxic Waste_strip100_36
+  - first:
+      213: -8772257962320829342
+    second: Toxic Waste_strip100_37
+  - first:
+      213: -657004197111211412
+    second: Toxic Waste_strip100_38
+  - first:
+      213: 1544547987493520020
+    second: Toxic Waste_strip100_39
+  - first:
+      213: 5426631270999657671
+    second: Toxic Waste_strip100_40
+  - first:
+      213: -9150454997950340432
+    second: Toxic Waste_strip100_41
+  - first:
+      213: -4435864169817442716
+    second: Toxic Waste_strip100_42
+  - first:
+      213: 5049259412864513845
+    second: Toxic Waste_strip100_43
+  - first:
+      213: 2853326964791944395
+    second: Toxic Waste_strip100_44
+  - first:
+      213: -3386460544814896051
+    second: Toxic Waste_strip100_45
+  - first:
+      213: 4974071924921011677
+    second: Toxic Waste_strip100_46
+  - first:
+      213: 188640602928350827
+    second: Toxic Waste_strip100_47
+  - first:
+      213: 7089863068087821951
+    second: Toxic Waste_strip100_48
+  - first:
+      213: -7119734934606502373
+    second: Toxic Waste_strip100_49
+  - first:
+      213: 7637739921206700184
+    second: Toxic Waste_strip100_50
+  - first:
+      213: -7069439560554075251
+    second: Toxic Waste_strip100_51
+  - first:
+      213: 2839269629501289791
+    second: Toxic Waste_strip100_52
+  - first:
+      213: -7825265788790700823
+    second: Toxic Waste_strip100_53
+  - first:
+      213: 2782423678908122996
+    second: Toxic Waste_strip100_54
+  - first:
+      213: 4846517278358119622
+    second: Toxic Waste_strip100_55
+  - first:
+      213: -1118430275128371294
+    second: Toxic Waste_strip100_56
+  - first:
+      213: 6511005683365754646
+    second: Toxic Waste_strip100_57
+  - first:
+      213: -7052445866325634573
+    second: Toxic Waste_strip100_58
+  - first:
+      213: -5853174139856276155
+    second: Toxic Waste_strip100_59
+  - first:
+      213: 5401643890808482267
+    second: Toxic Waste_strip100_60
+  - first:
+      213: 3571634663469354231
+    second: Toxic Waste_strip100_61
+  - first:
+      213: 2866767786444293216
+    second: Toxic Waste_strip100_62
+  - first:
+      213: 7292671265699960025
+    second: Toxic Waste_strip100_63
+  - first:
+      213: -4450295250275337868
+    second: Toxic Waste_strip100_64
+  - first:
+      213: -5468741977341353003
+    second: Toxic Waste_strip100_65
+  - first:
+      213: 1810753931428018439
+    second: Toxic Waste_strip100_66
+  - first:
+      213: 5751254352936295045
+    second: Toxic Waste_strip100_67
+  - first:
+      213: -1174811503332506449
+    second: Toxic Waste_strip100_68
+  - first:
+      213: 2799592262197862824
+    second: Toxic Waste_strip100_69
+  - first:
+      213: -1840646957665046348
+    second: Toxic Waste_strip100_70
+  - first:
+      213: -1159826599318459332
+    second: Toxic Waste_strip100_71
+  - first:
+      213: 6419048766369129727
+    second: Toxic Waste_strip100_72
+  - first:
+      213: 5254399834307769048
+    second: Toxic Waste_strip100_73
+  - first:
+      213: 4526539991788794424
+    second: Toxic Waste_strip100_74
+  - first:
+      213: -8167875635280881316
+    second: Toxic Waste_strip100_75
+  - first:
+      213: -2251700809137141992
+    second: Toxic Waste_strip100_76
+  - first:
+      213: -7100965577822424993
+    second: Toxic Waste_strip100_77
+  - first:
+      213: 4558051997873253075
+    second: Toxic Waste_strip100_78
+  - first:
+      213: -6720951585256278237
+    second: Toxic Waste_strip100_79
+  - first:
+      213: -6238528739322321090
+    second: Toxic Waste_strip100_80
+  - first:
+      213: 5904170408795301201
+    second: Toxic Waste_strip100_81
+  - first:
+      213: -9202305677270206269
+    second: Toxic Waste_strip100_82
+  - first:
+      213: 583230845440029641
+    second: Toxic Waste_strip100_83
+  - first:
+      213: 8198127574004853568
+    second: Toxic Waste_strip100_84
+  - first:
+      213: -3183123523343520601
+    second: Toxic Waste_strip100_85
+  - first:
+      213: 8662677641440039371
+    second: Toxic Waste_strip100_86
+  - first:
+      213: -3100584198583518169
+    second: Toxic Waste_strip100_87
+  - first:
+      213: -5026912066798004856
+    second: Toxic Waste_strip100_88
+  - first:
+      213: 4061277471159788110
+    second: Toxic Waste_strip100_89
+  - first:
+      213: 7414727734522036242
+    second: Toxic Waste_strip100_90
+  - first:
+      213: 1912659072588793269
+    second: Toxic Waste_strip100_91
+  - first:
+      213: -2958936943678747117
+    second: Toxic Waste_strip100_92
+  - first:
+      213: -2337497698727774576
+    second: Toxic Waste_strip100_93
+  - first:
+      213: -3580163193973026955
+    second: Toxic Waste_strip100_94
+  - first:
+      213: -6623242121271351885
+    second: Toxic Waste_strip100_95
+  - first:
+      213: -1899350882738234831
+    second: Toxic Waste_strip100_96
+  - first:
+      213: -3195796653688696368
+    second: Toxic Waste_strip100_97
+  - first:
+      213: -8039873310556127769
+    second: Toxic Waste_strip100_98
+  - first:
+      213: -6206527833302949616
+    second: Toxic Waste_strip100_99
+  - first:
+      213: -3570747737050734082
+    second: Toxic Waste_strip100_100
+  - first:
+      213: 1464525710591604690
+    second: Toxic Waste_strip100_101
+  - first:
+      213: -6054227201273111317
+    second: Toxic Waste_strip100_102
+  - first:
+      213: -2207659047345056423
+    second: Toxic Waste_strip100_103
+  - first:
+      213: 857044529010532091
+    second: Toxic Waste_strip100_104
+  - first:
+      213: 263295668210784686
+    second: Toxic Waste_strip100_105
+  - first:
+      213: -3336823638917605011
+    second: Toxic Waste_strip100_106
+  - first:
+      213: 4854334096537520680
+    second: Toxic Waste_strip100_107
+  - first:
+      213: 2652795884909470973
+    second: Toxic Waste_strip100_108
+  - first:
+      213: 2791454042341316629
+    second: Toxic Waste_strip100_109
+  - first:
+      213: 5672413784442622840
+    second: Toxic Waste_strip100_110
+  - first:
+      213: 118779570866843995
+    second: Toxic Waste_strip100_111
+  - first:
+      213: -7027745904613776060
+    second: Toxic Waste_strip100_112
+  - first:
+      213: 8282921089048927883
+    second: Toxic Waste_strip100_113
+  - first:
+      213: -3001028077040600354
+    second: Toxic Waste_strip100_114
+  - first:
+      213: -5608337764594752521
+    second: Toxic Waste_strip100_115
+  - first:
+      213: 1049898105898175347
+    second: Toxic Waste_strip100_116
+  - first:
+      213: 1011455346522782428
+    second: Toxic Waste_strip100_117
+  - first:
+      213: 15266635455900115
+    second: Toxic Waste_strip100_118
+  - first:
+      213: 7941121884733183271
+    second: Toxic Waste_strip100_119
+  - first:
+      213: 7226775112434847260
+    second: Toxic Waste_strip100_120
+  - first:
+      213: -2636567303886361196
+    second: Toxic Waste_strip100_121
+  - first:
+      213: 1526687315578653337
+    second: Toxic Waste_strip100_122
+  - first:
+      213: -4914590459877958900
+    second: Toxic Waste_strip100_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa29364d1089f400800000000000000
+      internalID: 358458508573223679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4eec0810af784b0800000000000000
+      internalID: -5438103140663630641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_2
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d878ecaccb2243d0800000000000000
+      internalID: -3223966225169614634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_3
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 20
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83a8f5c641229300800000000000000
+      internalID: 257304716566373261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_4
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c93146eac0b9c4a0800000000000000
+      internalID: -6572527795677611577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_5
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb87f4944df9afee0800000000000000
+      internalID: -1226492214393210693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_6
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cec95c433a8c320800000000000000
+      internalID: 2578490233718631545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_7
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3e4e53b8553d910800000000000000
+      internalID: 1860925127427154870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_8
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbce7073453ccf340800000000000000
+      internalID: 4899005261140192445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_9
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf1e6e38820dc970800000000000000
+      internalID: 8776674033001177055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_10
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c03d3f82ed5dee0800000000000000
+      internalID: -1236838255172580313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_11
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d6032330ef1a110800000000000000
+      internalID: 1270575859575582025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_12
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ced7ded3634149d0800000000000000
+      internalID: -2791876197773484350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_13
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7b56390f1ea9d20800000000000000
+      internalID: 3286187301501515690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_14
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 20
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a02bc3a522698280800000000000000
+      internalID: -9040586863168249692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_15
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6fb7d09eb4b0c50800000000000000
+      internalID: 6632478340558878426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_16
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 21
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee0db27bd71566d0800000000000000
+      internalID: -2997963745654927633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_17
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fa4f6b43900ab80800000000000000
+      internalID: -8385692384151425274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_18
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 22
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c133bd0f87c4abf50800000000000000
+      internalID: 6897909861592019740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_19
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313901833757cb760800000000000000
+      internalID: 7474978619250479891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_20
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4729fad2e6ae74ea0800000000000000
+      internalID: -5888480228829851020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_21
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642c7f498ba386b10800000000000000
+      internalID: 1974893001049621062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_22
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eda07e7cedc63bb0800000000000000
+      internalID: -4956547924257362459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_23
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c3c3241e7e7a4c0800000000000000
+      internalID: -4276194366500094905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_24
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a177841bb01dd6450800000000000000
+      internalID: 6083748519796569882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_25
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f48959426a2daa0800000000000000
+      internalID: -6137660666093744276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_26
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ccd469c1ea94db0800000000000000
+      internalID: -4807119689437295607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_27
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754c9dea5fc959b20800000000000000
+      internalID: 3140588894175216727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_28
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2336e841d049aee0800000000000000
+      internalID: -1249396154003213525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_29
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fb8d4e5f3349c60800000000000000
+      internalID: 7823935583848808257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_30
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13aa98f22f0fd8d0800000000000000
+      internalID: -2819518198836452578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_31
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa248c4e2ba0498c0800000000000000
+      internalID: -3993555206112001361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_32
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a783e67d0571b610800000000000000
+      internalID: 1635216840401848224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_33
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 0
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f098827c5c9a1d40800000000000000
+      internalID: 5555925011187405043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_34
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61080269c2e14b040800000000000000
+      internalID: 4662384691081412630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_35
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f756555f1e42c6460800000000000000
+      internalID: 7236199254179800447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_36
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db09ac0b56a3e3f40800000000000000
+      internalID: 5710065585984540861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_37
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26466c55cdda24680800000000000000
+      internalID: -8772257962320829342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_38
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 17
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ade37e92ad1e6f0800000000000000
+      internalID: -657004197111211412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_39
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492881516365f6510800000000000000
+      internalID: 1544547987493520020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_40
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc06f2b3644f4b40800000000000000
+      internalID: 5426631270999657671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_41
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2e8f919ad030180800000000000000
+      internalID: -9150454997950340432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_42
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466f52e2a05a072c0800000000000000
+      internalID: -4435864169817442716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_43
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53736921fa2921640800000000000000
+      internalID: 5049259412864513845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_44
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4a774c1cd099720800000000000000
+      internalID: 2853326964791944395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_45
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cae64a310e001d0800000000000000
+      internalID: -3386460544814896051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_46
+      rect:
+        serializedVersion: 2
+        x: 2197
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd092cdf04770540800000000000000
+      internalID: 4974071924921011677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_47
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6682cff0af2e9200800000000000000
+      internalID: 188640602928350827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_48
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76298f85e0446260800000000000000
+      internalID: 7089863068087821951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_49
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1627d78cce913d90800000000000000
+      internalID: -7119734934606502373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_50
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898685aedf3bef960800000000000000
+      internalID: 7637739921206700184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_51
+      rect:
+        serializedVersion: 2
+        x: 2320
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ba418dc2e44ed90800000000000000
+      internalID: -7069439560554075251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_52
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 24
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35baf75fac176720800000000000000
+      internalID: 2839269629501289791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_53
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e40d12a932176390800000000000000
+      internalID: -7825265788790700823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_54
+      rect:
+        serializedVersion: 2
+        x: 2441
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47744f318972d9620800000000000000
+      internalID: 2782423678908122996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_55
+      rect:
+        serializedVersion: 2
+        x: 2442
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4245669c9424340800000000000000
+      internalID: 4846517278358119622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_56
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a75ee827998a70f0800000000000000
+      internalID: -1118430275128371294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_57
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617b0971c2dbb5a50800000000000000
+      internalID: 6511005683365754646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_58
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f11dfb99dda02e90800000000000000
+      internalID: -7052445866325634573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_59
+      rect:
+        serializedVersion: 2
+        x: 2685
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5453d59912955cea0800000000000000
+      internalID: -5853174139856276155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_60
+      rect:
+        serializedVersion: 2
+        x: 2746
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd96cc2ef7e76fa40800000000000000
+      internalID: 5401643890808482267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_61
+      rect:
+        serializedVersion: 2
+        x: 2807
+        y: 0
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc00979dcef09130800000000000000
+      internalID: 3571634663469354231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_62
+      rect:
+        serializedVersion: 2
+        x: 2867
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0648b8cec1ec8c720800000000000000
+      internalID: 2866767786444293216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_63
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d49ebfb0e5c43560800000000000000
+      internalID: 7292671265699960025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_64
+      rect:
+        serializedVersion: 2
+        x: 2989
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479fabd6c006d32c0800000000000000
+      internalID: -4450295250275337868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_65
+      rect:
+        serializedVersion: 2
+        x: 3050
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d32d4075202b14b0800000000000000
+      internalID: -5468741977341353003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_66
+      rect:
+        serializedVersion: 2
+        x: 3111
+        y: 0
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709b86a5b17112910800000000000000
+      internalID: 1810753931428018439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_67
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 0
+        width: 306
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58adfafcc5f80df40800000000000000
+      internalID: 5751254352936295045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_68
+      rect:
+        serializedVersion: 2
+        x: 3477
+        y: 0
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4c2d1892b32bfe0800000000000000
+      internalID: -1174811503332506449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_69
+      rect:
+        serializedVersion: 2
+        x: 3538
+        y: 0
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a16c3064562ad620800000000000000
+      internalID: 2799592262197862824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_70
+      rect:
+        serializedVersion: 2
+        x: 3598
+        y: 0
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0b87b1855b476e0800000000000000
+      internalID: -1840646957665046348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_71
+      rect:
+        serializedVersion: 2
+        x: 3659
+        y: 0
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ce29a5ad777efe0800000000000000
+      internalID: -1159826599318459332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_72
+      rect:
+        serializedVersion: 2
+        x: 3720
+        y: 0
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4675be7da051950800000000000000
+      internalID: 6419048766369129727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_73
+      rect:
+        serializedVersion: 2
+        x: 3781
+        y: 0
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d239cf6fc06be840800000000000000
+      internalID: 5254399834307769048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_74
+      rect:
+        serializedVersion: 2
+        x: 3844
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832bb20d32081de30800000000000000
+      internalID: 4526539991788794424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_75
+      rect:
+        serializedVersion: 2
+        x: 3905
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59d38d8260e5ae80800000000000000
+      internalID: -8167875635280881316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_76
+      rect:
+        serializedVersion: 2
+        x: 3966
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817cbea4b0a50c0e0800000000000000
+      internalID: -2251700809137141992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_77
+      rect:
+        serializedVersion: 2
+        x: 4027
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f503e93fd6d447d90800000000000000
+      internalID: -7100965577822424993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_78
+      rect:
+        serializedVersion: 2
+        x: 4088
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daaef87424714f30800000000000000
+      internalID: 4558051997873253075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_79
+      rect:
+        serializedVersion: 2
+        x: 4149
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327733074226ab2a0800000000000000
+      internalID: -6720951585256278237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_80
+      rect:
+        serializedVersion: 2
+        x: 4210
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37a0ab2a2b4c69a0800000000000000
+      internalID: -6238528739322321090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_81
+      rect:
+        serializedVersion: 2
+        x: 4271
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155ed9584b3dfe150800000000000000
+      internalID: 5904170408795301201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_82
+      rect:
+        serializedVersion: 2
+        x: 4331
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8bfbf0eb7da4080800000000000000
+      internalID: -9202305677270206269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_83
+      rect:
+        serializedVersion: 2
+        x: 4392
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3f0842d5d081800800000000000000
+      internalID: 583230845440029641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_84
+      rect:
+        serializedVersion: 2
+        x: 4453
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04be4efc79995c170800000000000000
+      internalID: 8198127574004853568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_85
+      rect:
+        serializedVersion: 2
+        x: 4514
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac6bea350643d3d0800000000000000
+      internalID: -3183123523343520601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_86
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc190c50b63083870800000000000000
+      internalID: 8662677641440039371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_87
+      rect:
+        serializedVersion: 2
+        x: 4636
+        y: 0
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c7d37591388f4d0800000000000000
+      internalID: -3100584198583518169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_88
+      rect:
+        serializedVersion: 2
+        x: 4701
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8855165eb12dc3ab0800000000000000
+      internalID: -5026912066798004856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_89
+      rect:
+        serializedVersion: 2
+        x: 4758
+        y: 14
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42a6caa75e8c5830800000000000000
+      internalID: 4061277471159788110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_90
+      rect:
+        serializedVersion: 2
+        x: 4762
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2104c62f69766e660800000000000000
+      internalID: 7414727734522036242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_91
+      rect:
+        serializedVersion: 2
+        x: 4823
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b54516fa412b8a10800000000000000
+      internalID: 1912659072588793269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_92
+      rect:
+        serializedVersion: 2
+        x: 4884
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e8f3fd68ebfe6d0800000000000000
+      internalID: -2958936943678747117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_93
+      rect:
+        serializedVersion: 2
+        x: 4945
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096b9044a3a8f8fd0800000000000000
+      internalID: -2337497698727774576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_94
+      rect:
+        serializedVersion: 2
+        x: 5005
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f4f492b84b05ec0800000000000000
+      internalID: -3580163193973026955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_95
+      rect:
+        serializedVersion: 2
+        x: 5066
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b56734d1648514a0800000000000000
+      internalID: -6623242121271351885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_96
+      rect:
+        serializedVersion: 2
+        x: 5127
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a10927f6624a5e0800000000000000
+      internalID: -1899350882738234831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_97
+      rect:
+        serializedVersion: 2
+        x: 5188
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1d08220ef36a3d0800000000000000
+      internalID: -3195796653688696368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_98
+      rect:
+        serializedVersion: 2
+        x: 5248
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed782532d1ac6090800000000000000
+      internalID: -8039873310556127769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_99
+      rect:
+        serializedVersion: 2
+        x: 5309
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0112767b1dbfdd9a0800000000000000
+      internalID: -6206527833302949616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_100
+      rect:
+        serializedVersion: 2
+        x: 5370
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1af8e0ad7227ec0800000000000000
+      internalID: -3570747737050734082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_101
+      rect:
+        serializedVersion: 2
+        x: 5431
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d73d38df5a035410800000000000000
+      internalID: 1464525710591604690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_102
+      rect:
+        serializedVersion: 2
+        x: 5492
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becdb96ef601bfba0800000000000000
+      internalID: -6054227201273111317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_103
+      rect:
+        serializedVersion: 2
+        x: 5553
+        y: 0
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95512d90bc1dc51e0800000000000000
+      internalID: -2207659047345056423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_104
+      rect:
+        serializedVersion: 2
+        x: 5613
+        y: 0
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe5d545575d4eb00800000000000000
+      internalID: 857044529010532091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_105
+      rect:
+        serializedVersion: 2
+        x: 5674
+        y: 0
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea95a96e30a67a300800000000000000
+      internalID: 263295668210784686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_106
+      rect:
+        serializedVersion: 2
+        x: 5735
+        y: 0
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d699034649831b1d0800000000000000
+      internalID: -3336823638917605011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_107
+      rect:
+        serializedVersion: 2
+        x: 5796
+        y: 0
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a8f25342f0e5340800000000000000
+      internalID: 4854334096537520680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_108
+      rect:
+        serializedVersion: 2
+        x: 5857
+        y: 0
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4a5ad5dcf90d420800000000000000
+      internalID: 2652795884909470973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_109
+      rect:
+        serializedVersion: 2
+        x: 5918
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518159869ac3db620800000000000000
+      internalID: 2791454042341316629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_110
+      rect:
+        serializedVersion: 2
+        x: 5979
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8735bb0884678be40800000000000000
+      internalID: 5672413784442622840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_111
+      rect:
+        serializedVersion: 2
+        x: 6040
+        y: 0
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b517710f36df5a100800000000000000
+      internalID: 118779570866843995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_112
+      rect:
+        serializedVersion: 2
+        x: 6091
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4452ac7955e687e90800000000000000
+      internalID: -7027745904613776060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_113
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 16
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e5a5f78d8d2f270800000000000000
+      internalID: 8282921089048927883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_114
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda75033dd43a56d0800000000000000
+      internalID: -3001028077040600354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_115
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 15
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3ebe0748e2b22b0800000000000000
+      internalID: -5608337764594752521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_116
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b8a64c3ccf19e00800000000000000
+      internalID: 1049898105898175347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_117
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaf8ab5749690e00800000000000000
+      internalID: 1011455346522782428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_118
+      rect:
+        serializedVersion: 2
+        x: 3654
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9a34f8cec363000800000000000000
+      internalID: 15266635455900115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_119
+      rect:
+        serializedVersion: 2
+        x: 3715
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7251a91c748843e60800000000000000
+      internalID: 7941121884733183271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_120
+      rect:
+        serializedVersion: 2
+        x: 4264
+        y: 12
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e0058fca9aa4460800000000000000
+      internalID: 7226775112434847260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_121
+      rect:
+        serializedVersion: 2
+        x: 4386
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49da1799108096bd0800000000000000
+      internalID: -2636567303886361196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_122
+      rect:
+        serializedVersion: 2
+        x: 4447
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a09285602ef2510800000000000000
+      internalID: 1526687315578653337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic Waste_strip100_123
+      rect:
+        serializedVersion: 2
+        x: 4697
+        y: 13
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b537ee30edbcbb0800000000000000
+      internalID: -4914590459877958900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Toxic Waste_strip100_0: 358458508573223679
+      Toxic Waste_strip100_1: -5438103140663630641
+      Toxic Waste_strip100_10: -1236838255172580313
+      Toxic Waste_strip100_100: -3570747737050734082
+      Toxic Waste_strip100_101: 1464525710591604690
+      Toxic Waste_strip100_102: -6054227201273111317
+      Toxic Waste_strip100_103: -2207659047345056423
+      Toxic Waste_strip100_104: 857044529010532091
+      Toxic Waste_strip100_105: 263295668210784686
+      Toxic Waste_strip100_106: -3336823638917605011
+      Toxic Waste_strip100_107: 4854334096537520680
+      Toxic Waste_strip100_108: 2652795884909470973
+      Toxic Waste_strip100_109: 2791454042341316629
+      Toxic Waste_strip100_11: 1270575859575582025
+      Toxic Waste_strip100_110: 5672413784442622840
+      Toxic Waste_strip100_111: 118779570866843995
+      Toxic Waste_strip100_112: -7027745904613776060
+      Toxic Waste_strip100_113: 8282921089048927883
+      Toxic Waste_strip100_114: -3001028077040600354
+      Toxic Waste_strip100_115: -5608337764594752521
+      Toxic Waste_strip100_116: 1049898105898175347
+      Toxic Waste_strip100_117: 1011455346522782428
+      Toxic Waste_strip100_118: 15266635455900115
+      Toxic Waste_strip100_119: 7941121884733183271
+      Toxic Waste_strip100_12: -2791876197773484350
+      Toxic Waste_strip100_120: 7226775112434847260
+      Toxic Waste_strip100_121: -2636567303886361196
+      Toxic Waste_strip100_122: 1526687315578653337
+      Toxic Waste_strip100_123: -4914590459877958900
+      Toxic Waste_strip100_13: 3286187301501515690
+      Toxic Waste_strip100_14: -9040586863168249692
+      Toxic Waste_strip100_15: 6632478340558878426
+      Toxic Waste_strip100_16: -2997963745654927633
+      Toxic Waste_strip100_17: -8385692384151425274
+      Toxic Waste_strip100_18: 6897909861592019740
+      Toxic Waste_strip100_19: 7474978619250479891
+      Toxic Waste_strip100_2: -3223966225169614634
+      Toxic Waste_strip100_20: -5888480228829851020
+      Toxic Waste_strip100_21: 1974893001049621062
+      Toxic Waste_strip100_22: -4956547924257362459
+      Toxic Waste_strip100_23: -4276194366500094905
+      Toxic Waste_strip100_24: 6083748519796569882
+      Toxic Waste_strip100_25: -6137660666093744276
+      Toxic Waste_strip100_26: -4807119689437295607
+      Toxic Waste_strip100_27: 3140588894175216727
+      Toxic Waste_strip100_28: -1249396154003213525
+      Toxic Waste_strip100_29: 7823935583848808257
+      Toxic Waste_strip100_3: 257304716566373261
+      Toxic Waste_strip100_30: -2819518198836452578
+      Toxic Waste_strip100_31: -3993555206112001361
+      Toxic Waste_strip100_32: 1635216840401848224
+      Toxic Waste_strip100_33: 5555925011187405043
+      Toxic Waste_strip100_34: 4662384691081412630
+      Toxic Waste_strip100_35: 7236199254179800447
+      Toxic Waste_strip100_36: 5710065585984540861
+      Toxic Waste_strip100_37: -8772257962320829342
+      Toxic Waste_strip100_38: -657004197111211412
+      Toxic Waste_strip100_39: 1544547987493520020
+      Toxic Waste_strip100_4: -6572527795677611577
+      Toxic Waste_strip100_40: 5426631270999657671
+      Toxic Waste_strip100_41: -9150454997950340432
+      Toxic Waste_strip100_42: -4435864169817442716
+      Toxic Waste_strip100_43: 5049259412864513845
+      Toxic Waste_strip100_44: 2853326964791944395
+      Toxic Waste_strip100_45: -3386460544814896051
+      Toxic Waste_strip100_46: 4974071924921011677
+      Toxic Waste_strip100_47: 188640602928350827
+      Toxic Waste_strip100_48: 7089863068087821951
+      Toxic Waste_strip100_49: -7119734934606502373
+      Toxic Waste_strip100_5: -1226492214393210693
+      Toxic Waste_strip100_50: 7637739921206700184
+      Toxic Waste_strip100_51: -7069439560554075251
+      Toxic Waste_strip100_52: 2839269629501289791
+      Toxic Waste_strip100_53: -7825265788790700823
+      Toxic Waste_strip100_54: 2782423678908122996
+      Toxic Waste_strip100_55: 4846517278358119622
+      Toxic Waste_strip100_56: -1118430275128371294
+      Toxic Waste_strip100_57: 6511005683365754646
+      Toxic Waste_strip100_58: -7052445866325634573
+      Toxic Waste_strip100_59: -5853174139856276155
+      Toxic Waste_strip100_6: 2578490233718631545
+      Toxic Waste_strip100_60: 5401643890808482267
+      Toxic Waste_strip100_61: 3571634663469354231
+      Toxic Waste_strip100_62: 2866767786444293216
+      Toxic Waste_strip100_63: 7292671265699960025
+      Toxic Waste_strip100_64: -4450295250275337868
+      Toxic Waste_strip100_65: -5468741977341353003
+      Toxic Waste_strip100_66: 1810753931428018439
+      Toxic Waste_strip100_67: 5751254352936295045
+      Toxic Waste_strip100_68: -1174811503332506449
+      Toxic Waste_strip100_69: 2799592262197862824
+      Toxic Waste_strip100_7: 1860925127427154870
+      Toxic Waste_strip100_70: -1840646957665046348
+      Toxic Waste_strip100_71: -1159826599318459332
+      Toxic Waste_strip100_72: 6419048766369129727
+      Toxic Waste_strip100_73: 5254399834307769048
+      Toxic Waste_strip100_74: 4526539991788794424
+      Toxic Waste_strip100_75: -8167875635280881316
+      Toxic Waste_strip100_76: -2251700809137141992
+      Toxic Waste_strip100_77: -7100965577822424993
+      Toxic Waste_strip100_78: 4558051997873253075
+      Toxic Waste_strip100_79: -6720951585256278237
+      Toxic Waste_strip100_8: 4899005261140192445
+      Toxic Waste_strip100_80: -6238528739322321090
+      Toxic Waste_strip100_81: 5904170408795301201
+      Toxic Waste_strip100_82: -9202305677270206269
+      Toxic Waste_strip100_83: 583230845440029641
+      Toxic Waste_strip100_84: 8198127574004853568
+      Toxic Waste_strip100_85: -3183123523343520601
+      Toxic Waste_strip100_86: 8662677641440039371
+      Toxic Waste_strip100_87: -3100584198583518169
+      Toxic Waste_strip100_88: -5026912066798004856
+      Toxic Waste_strip100_89: 4061277471159788110
+      Toxic Waste_strip100_9: 8776674033001177055
+      Toxic Waste_strip100_90: 7414727734522036242
+      Toxic Waste_strip100_91: 1912659072588793269
+      Toxic Waste_strip100_92: -2958936943678747117
+      Toxic Waste_strip100_93: -2337497698727774576
+      Toxic Waste_strip100_94: -3580163193973026955
+      Toxic Waste_strip100_95: -6623242121271351885
+      Toxic Waste_strip100_96: -1899350882738234831
+      Toxic Waste_strip100_97: -3195796653688696368
+      Toxic Waste_strip100_98: -8039873310556127769
+      Toxic Waste_strip100_99: -6206527833302949616
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

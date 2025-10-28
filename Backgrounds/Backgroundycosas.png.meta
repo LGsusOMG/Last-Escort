@@ -1,0 +1,2632 @@
+fileFormatVersion: 2
+guid: 7d522bfb9622cfb4e949e06ddff9a21a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9201479956596399410
+    second: Backgroundycosas_0
+  - first:
+      213: 8683155282632809061
+    second: Backgroundycosas_1
+  - first:
+      213: -2338873597928741180
+    second: Backgroundycosas_2
+  - first:
+      213: 1463824436362002956
+    second: Backgroundycosas_3
+  - first:
+      213: -7085925577658470362
+    second: Backgroundycosas_4
+  - first:
+      213: -7803589076799456628
+    second: Backgroundycosas_5
+  - first:
+      213: -8833668776049867014
+    second: Backgroundycosas_6
+  - first:
+      213: 2971103120946537244
+    second: Backgroundycosas_7
+  - first:
+      213: 3938969196874027958
+    second: Backgroundycosas_8
+  - first:
+      213: -945987440583459027
+    second: Backgroundycosas_9
+  - first:
+      213: 2303209533689394654
+    second: Backgroundycosas_10
+  - first:
+      213: -4622868606633705936
+    second: Backgroundycosas_11
+  - first:
+      213: 8407666276885150158
+    second: Backgroundycosas_12
+  - first:
+      213: -7839161777670698542
+    second: Backgroundycosas_13
+  - first:
+      213: 7902216829493358191
+    second: Backgroundycosas_14
+  - first:
+      213: 2475512275210385242
+    second: Backgroundycosas_15
+  - first:
+      213: -5191081689156963849
+    second: Backgroundycosas_16
+  - first:
+      213: 999827949410916300
+    second: Backgroundycosas_17
+  - first:
+      213: -7552252552483133508
+    second: Backgroundycosas_18
+  - first:
+      213: 723509633949024251
+    second: Backgroundycosas_19
+  - first:
+      213: 1318855123285131088
+    second: Backgroundycosas_20
+  - first:
+      213: 4783214015796026038
+    second: Backgroundycosas_21
+  - first:
+      213: -7873136841701236853
+    second: Backgroundycosas_22
+  - first:
+      213: 1785259839556428539
+    second: Backgroundycosas_23
+  - first:
+      213: 3481334856919284409
+    second: Backgroundycosas_24
+  - first:
+      213: 523572005261600488
+    second: Backgroundycosas_25
+  - first:
+      213: 3494314758786081028
+    second: Backgroundycosas_26
+  - first:
+      213: 8591074312577234633
+    second: Backgroundycosas_27
+  - first:
+      213: -1618831915292829993
+    second: Backgroundycosas_28
+  - first:
+      213: -3566212282130963908
+    second: Backgroundycosas_29
+  - first:
+      213: 5503165274811714887
+    second: Backgroundycosas_30
+  - first:
+      213: 6253407074600050497
+    second: Backgroundycosas_31
+  - first:
+      213: -1611581613025090846
+    second: Backgroundycosas_32
+  - first:
+      213: 5071361548697505257
+    second: Backgroundycosas_33
+  - first:
+      213: -663074846275105223
+    second: Backgroundycosas_34
+  - first:
+      213: 4136796498109777724
+    second: Backgroundycosas_35
+  - first:
+      213: 7231224054922006052
+    second: Backgroundycosas_36
+  - first:
+      213: -7479193796262425052
+    second: Backgroundycosas_37
+  - first:
+      213: 2842892722850343310
+    second: Backgroundycosas_38
+  - first:
+      213: -7187570010029734606
+    second: Backgroundycosas_39
+  - first:
+      213: 3299954819470491398
+    second: Backgroundycosas_40
+  - first:
+      213: 4741913915646041247
+    second: Backgroundycosas_41
+  - first:
+      213: -1787840828406336020
+    second: Backgroundycosas_42
+  - first:
+      213: 4964376919227643590
+    second: Backgroundycosas_43
+  - first:
+      213: -1507068808187852471
+    second: Backgroundycosas_44
+  - first:
+      213: 1462651488382161404
+    second: Backgroundycosas_45
+  - first:
+      213: 6181406360312795921
+    second: Backgroundycosas_46
+  - first:
+      213: -4750212066545103271
+    second: Backgroundycosas_47
+  - first:
+      213: -3199574071652187248
+    second: Backgroundycosas_48
+  - first:
+      213: -3907900326923143201
+    second: Backgroundycosas_49
+  - first:
+      213: 3705229414744822710
+    second: Backgroundycosas_50
+  - first:
+      213: -8241710712808696720
+    second: Backgroundycosas_51
+  - first:
+      213: 1993981206819957332
+    second: Backgroundycosas_52
+  - first:
+      213: 6209838699472252573
+    second: Backgroundycosas_53
+  - first:
+      213: 6255638419169497294
+    second: Backgroundycosas_54
+  - first:
+      213: 4441582341611494048
+    second: Backgroundycosas_55
+  - first:
+      213: 5309875366022931414
+    second: Backgroundycosas_56
+  - first:
+      213: 7237254185791475775
+    second: Backgroundycosas_57
+  - first:
+      213: -2216001935821386248
+    second: Backgroundycosas_58
+  - first:
+      213: -1675051262317978124
+    second: Backgroundycosas_59
+  - first:
+      213: 4210427729584759962
+    second: Backgroundycosas_60
+  - first:
+      213: 7540127639161050598
+    second: Backgroundycosas_61
+  - first:
+      213: -677115451363229574
+    second: Backgroundycosas_62
+  - first:
+      213: -782174957702866536
+    second: Backgroundycosas_63
+  - first:
+      213: 2046722627094977626
+    second: Backgroundycosas_64
+  - first:
+      213: 1765903912286184473
+    second: Backgroundycosas_65
+  - first:
+      213: 2293225724208984212
+    second: Backgroundycosas_66
+  - first:
+      213: 8975459597483364570
+    second: Backgroundycosas_67
+  - first:
+      213: -8999368401904447334
+    second: Backgroundycosas_68
+  - first:
+      213: -7387119217431295657
+    second: Backgroundycosas_69
+  - first:
+      213: -5058543754779930648
+    second: Backgroundycosas_70
+  - first:
+      213: 3952704392678572730
+    second: Backgroundycosas_71
+  - first:
+      213: -7577687171960802860
+    second: Backgroundycosas_72
+  - first:
+      213: 7623678233980286123
+    second: Backgroundycosas_73
+  - first:
+      213: 66769362280473949
+    second: Backgroundycosas_74
+  - first:
+      213: 8599801567674706337
+    second: Backgroundycosas_75
+  - first:
+      213: -2830336102126865002
+    second: Backgroundycosas_76
+  - first:
+      213: -2738810362268703269
+    second: Backgroundycosas_77
+  - first:
+      213: -8241179075539452642
+    second: Backgroundycosas_78
+  - first:
+      213: -2294432719970079000
+    second: Backgroundycosas_79
+  - first:
+      213: -5385662231185106797
+    second: Backgroundycosas_80
+  - first:
+      213: -6796642572732527316
+    second: Backgroundycosas_81
+  - first:
+      213: -5021017328483132423
+    second: Backgroundycosas_82
+  - first:
+      213: 1156378372681159692
+    second: Backgroundycosas_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Backgroundycosas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 482
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d1eccd44932bf70800000000000000
+      internalID: 9201479956596399410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 482
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a92e669b3c08870800000000000000
+      internalID: 8683155282632809061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 482
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6eae4cad6aa8fd0800000000000000
+      internalID: -2338873597928741180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 482
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02c4e6b19c805410800000000000000
+      internalID: 1463824436362002956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 479
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620ffceda3cb9ad90800000000000000
+      internalID: -7085925577658470362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_5
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 472
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8aff30741514b390800000000000000
+      internalID: -7803589076799456628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 475
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6861c0d01886580800000000000000
+      internalID: -8833668776049867014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 474
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13a2130c8a7b3920800000000000000
+      internalID: 2971103120946537244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_8
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 474
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3d1e07d970aa630800000000000000
+      internalID: 3938969196874027958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_9
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 472
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fba025f6d2fd2f0800000000000000
+      internalID: -945987440583459027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 470
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed579d23ed4a6ff10800000000000000
+      internalID: 2303209533689394654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_11
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 470
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03efa4ace7548dfb0800000000000000
+      internalID: -4622868606633705936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 452
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec935cfdee70ea470800000000000000
+      internalID: 8407666276885150158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d94e1995e3b53390800000000000000
+      internalID: -7839161777670698542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_14
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 402
+        width: 66
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ea014b6505aad60800000000000000
+      internalID: 7902216829493358191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_15
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 450
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57b8096c49ca5220800000000000000
+      internalID: 2475512275210385242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_16
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 451
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1b3cd05b295f7b0800000000000000
+      internalID: -5191081689156963849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_17
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 437
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc71521093a10ed00800000000000000
+      internalID: 999827949410916300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_18
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 415
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7a43b2152013790800000000000000
+      internalID: -7552252552483133508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_19
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 436
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffba13cd2c6a0a00800000000000000
+      internalID: 723509633949024251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_20
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 415
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f3d9d3fb38d4210800000000000000
+      internalID: 1318855123285131088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_21
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 415
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba11380ec3616240800000000000000
+      internalID: 4783214015796026038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_22
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 414
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f5b5291cffcb290800000000000000
+      internalID: -7873136841701236853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_23
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 414
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf228888d5486c810800000000000000
+      internalID: 1785259839556428539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_24
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 415
+        width: 4
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bafbd28b9f205030800000000000000
+      internalID: 3481334856919284409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 354
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6e4fbf6f9144700800000000000000
+      internalID: 523572005261600488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 353
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40169da62cc4e7030800000000000000
+      internalID: 3494314758786081028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_27
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 353
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c63620e190a93770800000000000000
+      internalID: 8591074312577234633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_28
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 365
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6d7e133f0c889e0800000000000000
+      internalID: -1618831915292829993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_29
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 373
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32e2f1f2d4428ec0800000000000000
+      internalID: -3566212282130963908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 322
+        width: 24
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74dca6119ab2f5c40800000000000000
+      internalID: 5503165274811714887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_31
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 321
+        width: 21
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f53753a9098c650800000000000000
+      internalID: 6253407074600050497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_32
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 321
+        width: 27
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2a61dbf0382a9e0800000000000000
+      internalID: -1611581613025090846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_33
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 321
+        width: 22
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed80b59578116640800000000000000
+      internalID: 5071361548697505257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_34
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 322
+        width: 25
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e8640c0f84cc6f0800000000000000
+      internalID: -663074846275105223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_35
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 322
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37c9e15f7ad86930800000000000000
+      internalID: 4136796498109777724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_36
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 322
+        width: 33
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ec2ec17f77a5460800000000000000
+      internalID: 7231224054922006052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_37
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 354
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e09776ed0943890800000000000000
+      internalID: -7479193796262425052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_38
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 342
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89a9008edbf37720800000000000000
+      internalID: 2842892722850343310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_39
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 343
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2354de1482f904c90800000000000000
+      internalID: -7187570010029734606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_40
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 342
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f7065ac6bcbcd20800000000000000
+      internalID: 3299954819470491398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_41
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 342
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c50912599aec140800000000000000
+      internalID: 4741913915646041247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_42
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 341
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce576eb2d305037e0800000000000000
+      internalID: -1787840828406336020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c636b1718205e440800000000000000
+      internalID: 4964376919227643590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_44
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 308
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94944eb57e0d51be0800000000000000
+      internalID: -1507068808187852471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 265
+        width: 54
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1173b77c16c4410800000000000000
+      internalID: 1462651488382161404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_46
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 274
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113d8ce8554c8c550800000000000000
+      internalID: 6181406360312795921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_47
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 274
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e0ecd0b4bd31eb0800000000000000
+      internalID: -4750212066545103271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_48
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 274
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0930f9a7554d893d0800000000000000
+      internalID: -3199574071652187248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_49
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 273
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7fc1c8b5954c9c0800000000000000
+      internalID: -3907900326923143201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_50
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 274
+        width: 4
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b39135858e9b6330800000000000000
+      internalID: 3705229414744822710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_51
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 273
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074918de5cf8f9d80800000000000000
+      internalID: -8241710712808696720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_52
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 274
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45aee41d75b0cab10800000000000000
+      internalID: 1993981206819957332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_53
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 274
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e64826567cd2650800000000000000
+      internalID: 6209838699472252573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_54
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 274
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec052e99ffd70d650800000000000000
+      internalID: 6255638419169497294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_55
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 274
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa96607b9ba3ad30800000000000000
+      internalID: 4441582341611494048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_56
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 273
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3e461338770b940800000000000000
+      internalID: 5309875366022931414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_57
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 274
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f305f4d5654ef6460800000000000000
+      internalID: 7237254185791475775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_58
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 273
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdc9c1fafd2f31e0800000000000000
+      internalID: -2216001935821386248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_59
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 274
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd97f070c501c8e0800000000000000
+      internalID: -1675051262317978124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_60
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 274
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94aa5656b17e6a30800000000000000
+      internalID: 4210427729584759962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_61
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 243
+        width: 45
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e59c45732ae3a860800000000000000
+      internalID: 7540127639161050598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_62
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 224
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a700191a5176a96f0800000000000000
+      internalID: -677115451363229574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_63
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 210
+        width: 15
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8991ae525082525f0800000000000000
+      internalID: -782174957702866536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_64
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 210
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c10c5a26b676c10800000000000000
+      internalID: 2046722627094977626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_65
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 210
+        width: 15
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9146a478040c18810800000000000000
+      internalID: 1765903912286184473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_66
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 191
+        width: 20
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490b34965ac23df10800000000000000
+      internalID: 2293225724208984212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_67
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 234
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0dddb23fc3f8c70800000000000000
+      internalID: 8975459597483364570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_68
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 231
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a905c918e12db1380800000000000000
+      internalID: -8999368401904447334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_69
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 217
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759cb8bd53eab7990800000000000000
+      internalID: -7387119217431295657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 187
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef429f91417cc9b0800000000000000
+      internalID: -5058543754779930648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_71
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 208
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab28bbbe3b3dad630800000000000000
+      internalID: 3952704392678572730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_72
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 197
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1fd385aa5a6d690800000000000000
+      internalID: -7577687171960802860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_73
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 188
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4b54a36febcc960800000000000000
+      internalID: 7623678233980286123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_74
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 188
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d556b9891663de000800000000000000
+      internalID: 66769362280473949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114
+        width: 164
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9291c46f1a85770800000000000000
+      internalID: 8599801567674706337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_76
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695b3c59f40a8b8d0800000000000000
+      internalID: -2830336102126865002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_77
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5a0d18c7acdf9d0800000000000000
+      internalID: -2738810362268703269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_78
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1db6106b4371ad80800000000000000
+      internalID: -8241179075539452642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_79
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee662df8998820e0800000000000000
+      internalID: -2294432719970079000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_80
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 109
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39859f53cb84245b0800000000000000
+      internalID: -5385662231185106797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_81
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 31
+        width: 108
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d0bfa17997da1a0800000000000000
+      internalID: -6796642572732527316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_82
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 31
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb9eac9753c15ab0800000000000000
+      internalID: -5021017328483132423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_83
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 31
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04da91d0084c0010800000000000000
+      internalID: 1156378372681159692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_84
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 247
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 522a8cec9b87ae44c8ca0a479f7afebc
+      internalID: -220276963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_85
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 475
+        width: 3
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09711027237e97a49831ba5995346789
+      internalID: 71174670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_86
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 241
+        width: 45
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf31b81cd4ff1448b44b96923235745
+      internalID: -1559639660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_88
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 469
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cba27bb6de0ae842bad6f318b9da026
+      internalID: 1621194222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_89
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 425
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df49695fbfe300349a3defa34126d5e1
+      internalID: 1520313315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_90
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 425
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39d65d84f8d653f4382a56800f7ee769
+      internalID: -1374849361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_91
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 284
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269c07d2bf6f7124b88f9e23a96a4ce6
+      internalID: -271761708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_92
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 284
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba7b92e573571c4faa4938b9848c834
+      internalID: 957535960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_93
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 281
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575c30861208d0348be772fe55057c2a
+      internalID: -242046755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_94
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 281
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1399f72008059840b044a136c50ac60
+      internalID: 1753968989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_87
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 469
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4620f5453099a943bb236c256606e69
+      internalID: 1517273751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_95
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 436
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 355b4984d78ee1c42ba41b756e36ac8e
+      internalID: 519748566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_96
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25b4178f039fc08458840748f1510479
+      internalID: -1113400972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_97
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6146022af8b93448697106c33d7c3a
+      internalID: -2109206786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_98
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 418
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f89391035bc524aba374e91384145e
+      internalID: -1705904027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_99
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19957405afd85664ea336f62fa7b79a1
+      internalID: -1512070402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_100
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b21173d029b7d2d42be32c32d3172613
+      internalID: 1516892050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 099ea576ef5149b44ad7bc889e2c7865
+      internalID: -1682044637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Backgroundycosas_102
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb75afdc346cf048b273f77bc0554e2
+      internalID: 2055522406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 9647d2b47da68ef4db74b9fc2e50b768
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Backgroundycosas_0: 9201479956596399410
+      Backgroundycosas_1: 8683155282632809061
+      Backgroundycosas_10: 2303209533689394654
+      Backgroundycosas_100: 1516892050
+      Backgroundycosas_101: -1682044637
+      Backgroundycosas_102: 2055522406
+      Backgroundycosas_11: -4622868606633705936
+      Backgroundycosas_12: 8407666276885150158
+      Backgroundycosas_13: -7839161777670698542
+      Backgroundycosas_14: 7902216829493358191
+      Backgroundycosas_15: 2475512275210385242
+      Backgroundycosas_16: -5191081689156963849
+      Backgroundycosas_17: 999827949410916300
+      Backgroundycosas_18: -7552252552483133508
+      Backgroundycosas_19: 723509633949024251
+      Backgroundycosas_2: -2338873597928741180
+      Backgroundycosas_20: 1318855123285131088
+      Backgroundycosas_21: 4783214015796026038
+      Backgroundycosas_22: -7873136841701236853
+      Backgroundycosas_23: 1785259839556428539
+      Backgroundycosas_24: 3481334856919284409
+      Backgroundycosas_25: 523572005261600488
+      Backgroundycosas_26: 3494314758786081028
+      Backgroundycosas_27: 8591074312577234633
+      Backgroundycosas_28: -1618831915292829993
+      Backgroundycosas_29: -3566212282130963908
+      Backgroundycosas_3: 1463824436362002956
+      Backgroundycosas_30: 5503165274811714887
+      Backgroundycosas_31: 6253407074600050497
+      Backgroundycosas_32: -1611581613025090846
+      Backgroundycosas_33: 5071361548697505257
+      Backgroundycosas_34: -663074846275105223
+      Backgroundycosas_35: 4136796498109777724
+      Backgroundycosas_36: 7231224054922006052
+      Backgroundycosas_37: -7479193796262425052
+      Backgroundycosas_38: 2842892722850343310
+      Backgroundycosas_39: -7187570010029734606
+      Backgroundycosas_4: -7085925577658470362
+      Backgroundycosas_40: 3299954819470491398
+      Backgroundycosas_41: 4741913915646041247
+      Backgroundycosas_42: -1787840828406336020
+      Backgroundycosas_43: 4964376919227643590
+      Backgroundycosas_44: -1507068808187852471
+      Backgroundycosas_45: 1462651488382161404
+      Backgroundycosas_46: 6181406360312795921
+      Backgroundycosas_47: -4750212066545103271
+      Backgroundycosas_48: -3199574071652187248
+      Backgroundycosas_49: -3907900326923143201
+      Backgroundycosas_5: -7803589076799456628
+      Backgroundycosas_50: 3705229414744822710
+      Backgroundycosas_51: -8241710712808696720
+      Backgroundycosas_52: 1993981206819957332
+      Backgroundycosas_53: 6209838699472252573
+      Backgroundycosas_54: 6255638419169497294
+      Backgroundycosas_55: 4441582341611494048
+      Backgroundycosas_56: 5309875366022931414
+      Backgroundycosas_57: 7237254185791475775
+      Backgroundycosas_58: -2216001935821386248
+      Backgroundycosas_59: -1675051262317978124
+      Backgroundycosas_6: -8833668776049867014
+      Backgroundycosas_60: 4210427729584759962
+      Backgroundycosas_61: 7540127639161050598
+      Backgroundycosas_62: -677115451363229574
+      Backgroundycosas_63: -782174957702866536
+      Backgroundycosas_64: 2046722627094977626
+      Backgroundycosas_65: 1765903912286184473
+      Backgroundycosas_66: 2293225724208984212
+      Backgroundycosas_67: 8975459597483364570
+      Backgroundycosas_68: -8999368401904447334
+      Backgroundycosas_69: -7387119217431295657
+      Backgroundycosas_7: 2971103120946537244
+      Backgroundycosas_70: -5058543754779930648
+      Backgroundycosas_71: 3952704392678572730
+      Backgroundycosas_72: -7577687171960802860
+      Backgroundycosas_73: 7623678233980286123
+      Backgroundycosas_74: 66769362280473949
+      Backgroundycosas_75: 8599801567674706337
+      Backgroundycosas_76: -2830336102126865002
+      Backgroundycosas_77: -2738810362268703269
+      Backgroundycosas_78: -8241179075539452642
+      Backgroundycosas_79: -2294432719970079000
+      Backgroundycosas_8: 3938969196874027958
+      Backgroundycosas_80: -5385662231185106797
+      Backgroundycosas_81: -6796642572732527316
+      Backgroundycosas_82: -5021017328483132423
+      Backgroundycosas_83: 1156378372681159692
+      Backgroundycosas_84: -220276963
+      Backgroundycosas_85: 71174670
+      Backgroundycosas_86: -1559639660
+      Backgroundycosas_87: 1517273751
+      Backgroundycosas_88: 1621194222
+      Backgroundycosas_89: 1520313315
+      Backgroundycosas_9: -945987440583459027
+      Backgroundycosas_90: -1374849361
+      Backgroundycosas_91: -271761708
+      Backgroundycosas_92: 957535960
+      Backgroundycosas_93: -242046755
+      Backgroundycosas_94: 1753968989
+      Backgroundycosas_95: 519748566
+      Backgroundycosas_96: -1113400972
+      Backgroundycosas_97: -2109206786
+      Backgroundycosas_98: -1705904027
+      Backgroundycosas_99: -1512070402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
