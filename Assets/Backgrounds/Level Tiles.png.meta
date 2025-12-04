@@ -1,0 +1,473 @@
+fileFormatVersion: 2
+guid: 5d2a8fc9181c8f14083069b9ab5f41be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1727043000156452280
+    second: Level Tiles_0
+  - first:
+      213: 6636967046999724853
+    second: Level Tiles_1
+  - first:
+      213: -7880776360099946726
+    second: Level Tiles_2
+  - first:
+      213: -9091147984850425196
+    second: Level Tiles_3
+  - first:
+      213: 6649272833535107497
+    second: Level Tiles_4
+  - first:
+      213: 6246817977231786369
+    second: Level Tiles_5
+  - first:
+      213: -7614971818442079267
+    second: Level Tiles_6
+  - first:
+      213: 7018558133925267355
+    second: Level Tiles_7
+  - first:
+      213: 5691057415296426038
+    second: Level Tiles_8
+  - first:
+      213: -8484937117005124923
+    second: Level Tiles_9
+  - first:
+      213: -894233449735245632
+    second: Level Tiles_10
+  - first:
+      213: 2649659848657973893
+    second: Level Tiles_11
+  - first:
+      213: 2934574685501922335
+    second: Level Tiles_12
+  - first:
+      213: 7932119667543320085
+    second: Level Tiles_13
+  - first:
+      213: -4663833282289051252
+    second: Level Tiles_14
+  - first:
+      213: 5348855824979930800
+    second: Level Tiles_15
+  - first:
+      213: 5328799824357731457
+    second: Level Tiles_16
+  - first:
+      213: 6739399016953134336
+    second: Level Tiles_17
+  - first:
+      213: -1024917457382946247
+    second: Level Tiles_18
+  - first:
+      213: 7481655212278512358
+    second: Level Tiles_19
+  - first:
+      213: 7294374391687602428
+    second: Level Tiles_20
+  - first:
+      213: 8305492609317797267
+    second: Level Tiles_21
+  - first:
+      213: 3284943219318106518
+    second: Level Tiles_22
+  - first:
+      213: 3636420767965039910
+    second: Level Tiles_23
+  - first:
+      213: 1738666565816938623
+    second: Level Tiles_24
+  - first:
+      213: 5943241366425067525
+    second: Level Tiles_25
+  - first:
+      213: -4028164253895705209
+    second: Level Tiles_26
+  - first:
+      213: 2285193984101598787
+    second: Level Tiles_27
+  - first:
+      213: 8397005253490214627
+    second: Level Tiles_28
+  - first:
+      213: 3799853604823787497
+    second: Level Tiles_29
+  - first:
+      213: 4686113849491013039
+    second: Level Tiles_30
+  - first:
+      213: -4672315671984078354
+    second: Level Tiles_31
+  - first:
+      213: 1645520335566607002
+    second: Level Tiles_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Level Tiles_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b974b08df6de66160800000000000000
+      internalID: 7018558133925267355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 185
+        width: 47
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dc8600c69277230800000000000000
+      internalID: 3636420767965039910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_24
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 222
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70fd5e970cf02810800000000000000
+      internalID: 1738666565816938623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 208
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5006c2cb882aa7250800000000000000
+      internalID: 5943241366425067525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_29
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 143
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7620a98bacbb430800000000000000
+      internalID: 3799853604823787497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b3537c0dfea52840ae5a8a6ca5d7157
+      internalID: -1959416278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbbc974979787a34485c3e0ef95c0b92
+      internalID: 460977167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_35
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11df5b995e3b6df4a9c01660e766723e
+      internalID: -299487324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 271
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b691944f27de3d4b9ac15d6f0eec8e7
+      internalID: -1631297972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level Tiles_0
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 415
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23e37d02ca486e24ba7e79aeed09c2cd
+      internalID: 1727043000156452280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 00761b092b49f14429eaa1bd18c20a9b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Level Tiles_0: 1727043000156452280
+      Level Tiles_1: 6636967046999724853
+      Level Tiles_10: -894233449735245632
+      Level Tiles_11: 2649659848657973893
+      Level Tiles_12: 2934574685501922335
+      Level Tiles_13: 7932119667543320085
+      Level Tiles_14: -4663833282289051252
+      Level Tiles_15: 5348855824979930800
+      Level Tiles_16: 5328799824357731457
+      Level Tiles_17: 6739399016953134336
+      Level Tiles_18: -1024917457382946247
+      Level Tiles_19: 7481655212278512358
+      Level Tiles_2: -7880776360099946726
+      Level Tiles_20: 7294374391687602428
+      Level Tiles_21: 8305492609317797267
+      Level Tiles_22: 3284943219318106518
+      Level Tiles_23: 3636420767965039910
+      Level Tiles_24: 1738666565816938623
+      Level Tiles_25: 5943241366425067525
+      Level Tiles_26: -4028164253895705209
+      Level Tiles_27: 2285193984101598787
+      Level Tiles_28: 8397005253490214627
+      Level Tiles_29: 3799853604823787497
+      Level Tiles_3: -9091147984850425196
+      Level Tiles_30: 4686113849491013039
+      Level Tiles_31: -4672315671984078354
+      Level Tiles_32: 1645520335566607002
+      Level Tiles_33: -1959416278
+      Level Tiles_34: 460977167
+      Level Tiles_35: -299487324
+      Level Tiles_36: -1631297972
+      Level Tiles_4: 6649272833535107497
+      Level Tiles_5: 6246817977231786369
+      Level Tiles_6: -7614971818442079267
+      Level Tiles_7: 7018558133925267355
+      Level Tiles_8: 5691057415296426038
+      Level Tiles_9: -8484937117005124923
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 3f9e7a8345208f041aa2fd6b0500c8c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1372597457708797231
+    second: Weapons Select_strip5_0
+  - first:
+      213: 3514239740416026550
+    second: Weapons Select_strip5_1
+  - first:
+      213: 8984022873926763750
+    second: Weapons Select_strip5_2
+  - first:
+      213: -7096928906939032260
+    second: Weapons Select_strip5_3
+  - first:
+      213: -806745548003669193
+    second: Weapons Select_strip5_4
+  - first:
+      213: -8282634001907612700
+    second: Weapons Select_strip5_5
+  - first:
+      213: 9145079451144600625
+    second: Weapons Select_strip5_6
+  - first:
+      213: -702480089523114040
+    second: Weapons Select_strip5_7
+  - first:
+      213: -4737413436172444811
+    second: Weapons Select_strip5_8
+  - first:
+      213: -808317926673670548
+    second: Weapons Select_strip5_9
+  - first:
+      213: -220603908649122789
+    second: Weapons Select_strip5_10
+  - first:
+      213: -7475004604838399265
+    second: Weapons Select_strip5_11
+  - first:
+      213: 3058631932685372727
+    second: Weapons Select_strip5_12
+  - first:
+      213: -2608557052547552524
+    second: Weapons Select_strip5_13
+  - first:
+      213: -3479860445141512998
+    second: Weapons Select_strip5_14
+  - first:
+      213: -4134187969991798875
+    second: Weapons Select_strip5_15
+  - first:
+      213: -430329705415073959
+    second: Weapons Select_strip5_16
+  - first:
+      213: 6768748603157245330
+    second: Weapons Select_strip5_17
+  - first:
+      213: 8536177627585258406
+    second: Weapons Select_strip5_18
+  - first:
+      213: -1914195669518002026
+    second: Weapons Select_strip5_19
+  - first:
+      213: 3614655364558502917
+    second: Weapons Select_strip5_20
+  - first:
+      213: -4193545248036986890
+    second: Weapons Select_strip5_21
+  - first:
+      213: -7341295126623349605
+    second: Weapons Select_strip5_22
+  - first:
+      213: -449241800691656406
+    second: Weapons Select_strip5_23
+  - first:
+      213: -5112076315148240013
+    second: Weapons Select_strip5_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Weapons Select_strip5_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 27
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2b9a172ed83fce0800000000000000
+      internalID: -1372597457708797231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 27
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7ee07bc6615c030800000000000000
+      internalID: 3514239740416026550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 28
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e483665439adac70800000000000000
+      internalID: 8984022873926763750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_3
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 27
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d92b1a2c4a28d90800000000000000
+      internalID: -7096928906939032260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_4
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 28
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b0d1bc23dddc4f0800000000000000
+      internalID: -806745548003669193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_5
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 26
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e389bf224c2e0d80800000000000000
+      internalID: -8282634001907612700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_6
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 28
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cb230ee49d9ee70800000000000000
+      internalID: 9145079451144600625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_7
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 27
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfa03a941a4046f0800000000000000
+      internalID: -702480089523114040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_8
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 28
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b57c66493514eb0800000000000000
+      internalID: -4737413436172444811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_9
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 27
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e190bd02748c4f0800000000000000
+      internalID: -808317926673670548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1408e4f9e140fcf0800000000000000
+      internalID: -220603908649122789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_11
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2b23a8ae2734890800000000000000
+      internalID: -7475004604838399265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_12
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dc0669981727a20800000000000000
+      internalID: 3058631932685372727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_13
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 12
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa20927e2b8ccbd0800000000000000
+      internalID: -2608557052547552524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_14
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc486bbc5d05bfc0800000000000000
+      internalID: -3479860445141512998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_15
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af02f5f1f960a6c0800000000000000
+      internalID: -4134187969991798875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_16
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f9f64b969270af0800000000000000
+      internalID: -430329705415073959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29deb110efc6fed50800000000000000
+      internalID: 6768748603157245330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_18
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a32bdf5358967670800000000000000
+      internalID: 8536177627585258406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_19
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698d9cf2e296f65e0800000000000000
+      internalID: -1914195669518002026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_20
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 0
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c38fd17e5d92230800000000000000
+      internalID: 3614655364558502917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_21
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 12
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff5a35b0d88dc5c0800000000000000
+      internalID: -4193545248036986890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_22
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b941f4a6afa7e1a90800000000000000
+      internalID: -7341295126623349605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_23
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29548366f8f3c9f0800000000000000
+      internalID: -449241800691656406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons Select_strip5_24
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 13
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bb6e22da14e09b0800000000000000
+      internalID: -5112076315148240013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Weapons Select_strip5_0: -1372597457708797231
+      Weapons Select_strip5_1: 3514239740416026550
+      Weapons Select_strip5_10: -220603908649122789
+      Weapons Select_strip5_11: -7475004604838399265
+      Weapons Select_strip5_12: 3058631932685372727
+      Weapons Select_strip5_13: -2608557052547552524
+      Weapons Select_strip5_14: -3479860445141512998
+      Weapons Select_strip5_15: -4134187969991798875
+      Weapons Select_strip5_16: -430329705415073959
+      Weapons Select_strip5_17: 6768748603157245330
+      Weapons Select_strip5_18: 8536177627585258406
+      Weapons Select_strip5_19: -1914195669518002026
+      Weapons Select_strip5_2: 8984022873926763750
+      Weapons Select_strip5_20: 3614655364558502917
+      Weapons Select_strip5_21: -4193545248036986890
+      Weapons Select_strip5_22: -7341295126623349605
+      Weapons Select_strip5_23: -449241800691656406
+      Weapons Select_strip5_24: -5112076315148240013
+      Weapons Select_strip5_3: -7096928906939032260
+      Weapons Select_strip5_4: -806745548003669193
+      Weapons Select_strip5_5: -8282634001907612700
+      Weapons Select_strip5_6: 9145079451144600625
+      Weapons Select_strip5_7: -702480089523114040
+      Weapons Select_strip5_8: -4737413436172444811
+      Weapons Select_strip5_9: -808317926673670548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

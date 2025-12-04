@@ -1,0 +1,35 @@
+Cosas por hacer:
+
+
+Player propiedades:
+-Moverse
+-Recibir daño
+-Morir
+-Arma en uso
+-Personaje en uso
+-Vida
+
+Zombie propiedades:
+-Moverse (programar alguna inteligencia para el zombie)
+-Recibir daño
+-Morir
+-Atacar
+-Vida
+
+Rogelio:
+
+Crear los scripts para darle vida al zombie y al player
+
+Jesus:
+Crear los escenarios, tambien el hud, crear menu
+
+Angie:
+Crear variantes de sprites
+
+Mar:
+qn sabe
+
+Robert:
+Buscar efectos de sonido,arreglar sprites, script para el cientifico, GameManager, Rondas de zombies
+
+(cualquier cosa que me falte o la puse mal la corrigen o agregan)
