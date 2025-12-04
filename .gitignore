@@ -1,0 +1,170 @@
+# =============== #
+# Unity generated #
+# =============== #
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+ECHO est  activado.
+# ===================================== #
+# Visual Studio / MonoDevelop generated #
+# ===================================== #
+.vs/
+*.private
+*.private.*
+*.csproj
+*.unityproj
+*.sln
+*.sln.DotSettings
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+ECHO est  activado.
+# ============ #
+# OS generated #
+# ============ #
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
+ECHO est  activado.
+# ============= #
+# Unity Package #
+# ============= #
+/[Pp]ackages/
+ECHO est  activado.
+# ==================== #
+# Asset import packages #
+# ==================== #
+/*.csproj
+/*.unityproj
+/*.sln
+/*.suo
+/*.tmp
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+ECHO est  activado.
+# ============== #
+# Project files  #
+# ============== #
+/*.pidb.meta
+/*.pdb.meta
+ECHO est  activado.
+# ============= #
+# Unity3D files #
+# ============= #
+sysinfo.txt
+*.apk
+*.unitypackage
+ECHO est  activado.
+# ================= #
+# Crashlytics files #
+# ================= #
+crashlytics-build.properties
+ECHO est  activado.
+# ==================== #
+# Build output folders #
+# ==================== #
+/[Ww]ebGL/
+ECHO est  activado.
+# ================== #
+# Visual Studio Code #
+# ================== #
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+ECHO est  activado.
+# ========================= #
+# JetBrains Rider           #
+# ========================= #
+.idea/
+*.iws
+ECHO est  activado.
+# ========================= #
+# Visual Studio 2022        #
+# ========================= #
+.vs/
+*.VC.db
+*.VC.VC.opendb
+ECHO est  activado.
+# =============== #
+# Gradle          #
+# =============== #
+.gradle/
+ECHO est  activado.
+# =============== #
+# Android         #
+# =============== #
+[Aa]ndroid/
+ECHO est  activado.
+# =============== #
+# iOS             #
+# =============== #
+[Ii][Oo][Ss]/
+ECHO est  activado.
+# =============== #
+# macOS           #
+# =============== #
+[Mm]ac[Oo][Ss]/
+ECHO est  activado.
+# ================= #
+# Auto-generated    #
+# ================= #
+Assets/AssetStoreTools*
+ECHO est  activado.
+# ================= #
+# Unity Cloud Build #
+# ================= #
+[Uu]nity[Cc]loud[Bb]uild/
+ECHO est  activado.
+# ================ #
+# NuGet            #
+# ================ #
+*.nupkg
+.nuke/temp/
+ECHO est  activado.
+# ========================= #
+# Cache directories         #
+# ========================= #
+/[Cc]ache/
+/[Cc}ache*/
+ECHO est  activado.
+# ========================= #
+# Others                    #
+# ========================= #
+*.log
+*.7z
+*.zip
+*.rar
+*.backup
+*.backup*
+ECHO est  activado.
+# ========================= #
+# NO ignorar estos archivos #
+# ========================= #
+!.gitignore
+!.gitattributes
+!Assets/
+!ProjectSettings/
+!Packages/manifest.json

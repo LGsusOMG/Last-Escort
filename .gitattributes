@@ -1,0 +1,33 @@
+# Archivos que NO deben ir en LFS 
+*.cs text diff=csharp 
+*.shader text 
+*.cginc text 
+*.json text 
+*.yml text 
+*.yaml text 
+*.md text 
+*.txt text 
+*.xml text 
+*.mat text 
+*.prefab text 
+*.unity text 
+*.asset text 
+*.controller text 
+*.anim text 
+*.overrideController text 
+*.mask text 
+*.physicMaterial text 
+*.physicsMaterial2D text 
+*.guiskin text 
+*.fontsettings text 
+*.brush text 
+*.colors text 
+*.gradients text 
+*.curves text 
+*.curvesnormalized text 
+*.particlecurves text 
+*.particlecurvessigned text 
+*.particledoublecurves text 
+*.particledoublecurvessigned text 
+*.flare text 
+*.renderTexture text 
